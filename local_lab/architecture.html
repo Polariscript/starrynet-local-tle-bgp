@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>StarryNet architecture</title>
+<style>
+html,body{margin:0;background:#f5f8fc;font-family:"Microsoft YaHei",system-ui,sans-serif;color:#14263a}
+svg{display:block;width:1400px;height:960px}
+.box{fill:#ffffff;stroke:#9db4cc;stroke-width:2;rx:12}
+.blue{fill:#e8f4ff;stroke:#3d8fd1}
+.green{fill:#e9f8f1;stroke:#35a879}
+.amber{fill:#fff6e6;stroke:#d99a2b}
+.grey{fill:#eef3f8;stroke:#8aa2b8}
+.title{font-size:30px;font-weight:700;fill:#0f2740}
+.sub{font-size:17px;fill:#5b7188}
+.h{font-size:21px;font-weight:700;fill:#12324d}
+.t{font-size:16px;fill:#294761}
+.t2{font-size:14px;fill:#5b7188}
+.mono{font-family:Consolas,monospace;font-size:15px;fill:#12324d}
+.arrow{stroke:#54708a;stroke-width:2.4;fill:none;marker-end:url(#a)}
+.arrow2{stroke:#54708a;stroke-width:2;fill:none;marker-end:url(#a);stroke-dasharray:7 6}
+</style></head>
+<body>
+<svg viewBox="0 0 1400 960" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#54708a"/></marker></defs>
+<text x="60" y="58" class="title">StarryNet 一次 example 的组件与数据流</text>
+<text x="60" y="88" class="sub">本仓库实际实现（单机 Docker + SSH），对应论文的 Observer / Synchronizer / Orchestrator / Unified API</text>
+
+<rect class="box grey" x="60" y="130" width="340" height="104" rx="12"/>
+<text x="82" y="166" class="h">实验入口</text>
+<text x="82" y="196" class="mono">example.py + config.json</text>
+<text x="82" y="220" class="t2">AS、GS 坐标、hello interval、事件序列</text>
+
+<rect class="box blue" x="480" y="118" width="840" height="128" rx="12"/>
+<text x="504" y="154" class="h">StarryNet（sn_synchronizer.py）</text>
+<text x="504" y="184" class="t">读取配置 → 建立 SSH/SFTP → 调 Observer 生成拓扑 → 生成 BIRD 配置</text>
+<text x="504" y="210" class="t">→ create_nodes / create_links / run_routing_deamon / start_emulation → stop_emulation</text>
+<text x="504" y="234" class="t2">统一 API：StarryNet 类的方法，bin/sn 提供交互式 CLI</text>
+
+<rect class="box green" x="60" y="318" width="500" height="188" rx="12"/>
+<text x="82" y="354" class="h">Observer（sn_observer.py）</text>
+<text x="82" y="384" class="t">合成轨道：sgp4init(Walker 5×5)</text>
+<text x="82" y="410" class="t">真实 TLE：tle_driver.py → Skyfield/SGP4 → 选星</text>
+<text x="82" y="436" class="t">计算 LLA、可见性、ISL/GSL 传播时延</text>
+<text x="82" y="462" class="t2">输出：position/、delay/、Topo_leo_change.txt</text>
+<text x="82" y="488" class="t2">真实 TLE 额外输出 tle_metadata.json</text>
+
+<rect class="box amber" x="640" y="318" width="680" height="188" rx="12"/>
+<text x="662" y="354" class="h">控制面：Paramiko SSH / SFTP</text>
+<text x="662" y="384" class="t">上传 sn_orchestrater.py、delay/1.txt、B*.conf</text>
+<text x="662" y="410" class="t">远端执行 docker service / network / exec / tc 命令</text>
+<text x="662" y="436" class="t">sn_utils.py：线程、远程命令、Ping/iPerf、路由表、资源采样</text>
+<text x="662" y="462" class="t2">运行中按 Topo_leo_change.txt 推进事件</text>
+<text x="662" y="488" class="t2">切换时增删 GSL 网络，更新 tc 时延</text>
+
+<rect class="box blue" x="180" y="592" width="1040" height="170" rx="12"/>
+<text x="204" y="628" class="h">Docker Engine（Ubuntu WSL2 原生 Engine，Swarm active）</text>
+<text x="204" y="658" class="t">27 个容器：25 卫星 + 2 地面站；每个节点运行 Linux 网络栈</text>
+<text x="204" y="684" class="t">50 条 ISL + 2 条 GSL：Docker 网络 + veth/网桥 + tc netem(delay / loss / rate)</text>
+<text x="204" y="710" class="t">BIRD 2.0.7 OSPF：每节点 B*.conf，hello 1s，cost 256</text>
+<text x="204" y="736" class="t2">接口命名：B&lt;src&gt;-eth&lt;dst&gt;；地面站额外 B&lt;id&gt;-default</text>
+
+<rect class="box green" x="60" y="820" width="620" height="108" rx="12"/>
+<text x="82" y="854" class="h">测量结果</text>
+<text x="82" y="882" class="t">Ping 结果、iPerf3、路由表、CPU/内存采样</text>
+<text x="82" y="906" class="t2">46/46 Ping、iPerf3 成功、切换 F099</text>
+
+<rect class="box grey" x="760" y="820" width="500" height="108" rx="12"/>
+<text x="782" y="854" class="h">展示与验证</text>
+<text x="782" y="882" class="t">run_state.json + run_evidence.json</text>
+<text x="782" y="906" class="t2">UI 回放 / 独立 Skyfield 校验 / 报告</text>
+
+<path class="arrow" d="M400 182 H472"/>
+<path class="arrow" d="M310 246 V310"/>
+<path class="arrow" d="M700 246 V310"/>
+<path class="arrow" d="M310 506 V584"/>
+<path class="arrow" d="M1000 506 V584"/>
+<path class="arrow" d="M310 762 V812"/>
+<path class="arrow" d="M1000 762 V812"/>
+<path class="arrow2" d="M560 874 H752"/>
+<path class="arrow2" d="M1010 812 V770 H1240 V770" opacity="0"/>
+</svg>
+</body></html>

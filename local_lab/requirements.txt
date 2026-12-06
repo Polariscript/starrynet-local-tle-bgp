@@ -1,0 +1,5 @@
+numpy==1.26.4
+skyfield==1.55
+sgp4==2.27
+paramiko>=3.4,<5
+requests>=2.31,<3

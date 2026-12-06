@@ -1,0 +1,22 @@
+{
+  "latest_tle_epoch_utc": "2026-12-05T22:28:44+00:00",
+  "start_utc": "2026-12-06T05:16:44+00:00",
+  "criterion": "First 100-second window in a six-minute grid from the latest epoch with both stations connected throughout and at least one handover; if no handover exists use the first fully connected window.",
+  "samples_checked": 69,
+  "ground_first": [
+    6,
+    6
+  ],
+  "ground_last": [
+    6,
+    16
+  ],
+  "handover_schedule": [
+    {
+      "frame": 99,
+      "station": 27,
+      "previous": 6,
+      "next": 16
+    }
+  ]
+}

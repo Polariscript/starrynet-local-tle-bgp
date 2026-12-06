@@ -1,0 +1,68 @@
+BGP / OSPF protocol-switch verification
+Date: 2026-12-06 (Asia/Shanghai)
+Engine: Ubuntu WSL2 native Docker Engine LAPTOP-A5PJNT53 (linux, Swarm active)
+Image: lwsen/starlab_node:1.0, BIRD 2.0.7-118-g6c11dbc
+
+CODE PATHS
+- starrynet/sn_bgp.py (new): eBGP configuration generated from live container
+  interfaces after create_links(); ASN base 65000; one unique ASN per node.
+- starrynet/sn_observer.py: generate_conf() now dispatches OSPF/BGP. For BGP it
+  only creates the directory and returns; the OSPF generator body is unchanged.
+- starrynet/sn_synchronizer.py: create_links() calls generate_bgp_configs() only
+  when Intra-AS routing is BGP.
+- OSPF configuration generation remains the original code path; example.py and
+  the Docker/BIRD startup path are unchanged.
+
+BGP CONFIGURATION
+- 27 nodes: ASN 65001..65027; router-id 10.255.0.<node>.
+- 50 ISL sessions (5x5 grid) plus 50 possible GSL sessions (25 satellites x 2
+  ground stations); 100 sessions / 200 per-node endpoints.
+- Each node originates /32 static prefixes for its interfaces and possible GSL
+  addresses; kernel imports only RTS_BGP routes, so the static origination
+  routes are not installed in the FIB.
+- Future GSL peers are preconfigured; a link that appears at a handover can
+  establish its session without rewriting the running BGP configuration.
+
+BGP FULL EXAMPLE (run: runs/bgp-2026-12-06/bgp-run/)
+Command:
+  .venv/Scripts/python.exe -u example.py --tle data/starlink-celestrak-2026-12-06.tle --tle-start-utc 2026-12-06T05:16:44Z
+Exit code: 0 (runs/bgp-2026-12-06/bgp-run/exit-code.txt)
+- 27 containers created; 50 ISL + 2 GSL links; BGP configuration generated.
+- BIRD on GS26: peer_6 (satellite 6) Established; route 9.27.27.10/32 via
+  9.1.6.50 on B26-eth6, AS65027; FIB route via 9.1.6.50.
+- BIRD on satellite 6: peer_1, peer_7, peer_11, peer_26, peer_27 Established
+  (four ISL neighbours and both ground stations).
+- 46/46 scheduled Ping files successful, 46/46 zero-loss.
+- Ping 26->27 at frame 35: 4/4 replies, 0% loss, RTT 13.970 ms.
+- iPerf3 13->14: sender 7.75 Mbit/s, receiver 4.05 Mbit/s.
+- BGP log line: "BGP configuration: 27 nodes, ASN base 65000, 200 sessions
+  (200 endpoints)." (The wording before the fix counted endpoints as sessions;
+  the archived run.log predates that wording change.)
+
+BGP HANDOVER NOTE
+- At frame 99 the GSL 6-27 -> 16-27 handover hit an existing race in
+  sn_establish_new_GSL(): the immediate `ip addr` query returned no line and
+  raised IndexError. The main example still reached cleanup and exited 0, and
+  all scheduled Pings had already completed by frame 79. BGP handover
+  reconnection is therefore preconfigured but not demonstrated in this run.
+- This race is in the shared GSL link-creation path, not in sn_bgp.py.
+
+OSPF REGRESSION (run: runs/bgp-2026-12-06/ospf-regression-run/)
+Command: same example.py command with config.json restored to OSPF.
+Exit code: 0.
+- OSPF configuration files: 27/27 byte-identical to the pre-change baseline
+  (runs/bgp-2026-12-06/ospf-baseline-conf).
+- Re-generated TLE position/delay/Topo files: byte-identical to the baseline
+  (0 differences).
+- 46/46 Ping files had replies; 45/46 zero-loss. The single partial result was
+  ping-13-14_3.txt at 25% loss (3/4 received); the configured ISL loss is 1%,
+  so this is consistent with random netem loss, not a changed route path.
+- iPerf3 13->14 succeeded; exit code 0.
+- OSPF protocol output still shows `ospf1 ... Running`; BIRD configs contain
+  `protocol ospf`, not BGP.
+
+SWITCH PROCEDURE
+1. Set config.json "Intra-AS routing" to "BGP" (or "OSPF").
+2. Run example.py normally; no other code or CLI change.
+3. BGP mode generates B<i>.conf after create_links(); OSPF mode generates them
+   in the constructor exactly as before.

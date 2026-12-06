@@ -1,0 +1,1011 @@
+Start StarryNet.
+python.exe : 'rm' is not recognized as an internal or external command,
+所在位置 行:1 字符: 294
++ ... tle-4.log'; & $py -u example.py --tle data/starlink-celestrak-2026-12 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('rm' is not rec...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+'rm' is not recognized as an internal or external command,
+operable program or batch file.
+'rm' is not recognized as an internal or external command,
+operable program or batch file.
+'rm' is not recognized as an internal or external command,
+operable program or batch file.
+Reset docker environment for constellation emulation ...
+Remove legacy containers.
+['Error response from daemon: service constellation-test not found\r\n']
+["docker: 'docker rm' requires at least 1 argument\r\n", '\r\n', 'Usage:  docker rm [OPTIONS] CONTAINER [CONTAINER...]\r\n', '\r\n', "See 'docker rm --help' for more information\r\n"]
+Remove legacy emulated ISLs.
+Creating new containers...
+Rename all containers ...
+Constellation initialization done. 27 have been created.
+Create Links.
+Run in link init thread.
+Initializing links ...
+[LINK-DIAG] Remote link initialization output:
+/home/user/./starlink-5-5-550-53-grid-LeastDelay/sn_orchestrater.py:421: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+
+  " ifconfig | sed 's/[ \t].*//;/^\(eth0\|\)\(lo\|\)$/d'") as f:
+
+/home/user/./starlink-5-5-550-53-grid-LeastDelay/sn_orchestrater.py:453: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+
+  " ifconfig | sed 's/[ \t].*//;/^\(eth0\|\)\(lo\|\)$/d'") as f:
+
+[1/50] Establish intra-orbit ISL from: (0,0) to (1,0)
+
+[3/50] Establish intra-orbit ISL from: (1,0) to (2,0)
+
+[5/50] Establish intra-orbit ISL from: (2,0) to (3,0)
+
+[7/50] Establish intra-orbit ISL from: (3,0) to (4,0)
+
+[9/50] Establish intra-orbit ISL from: (4,0) to (0,0)
+
+[11/50] Establish intra-orbit ISL from: (0,1) to (1,1)
+
+[13/50] Establish intra-orbit ISL from: (1,1) to (2,1)
+
+[15/50] Establish intra-orbit ISL from: (2,1) to (3,1)
+
+[17/50] Establish intra-orbit ISL from: (3,1) to (4,1)
+
+[19/50] Establish intra-orbit ISL from: (4,1) to (0,1)
+
+[21/50] Establish intra-orbit ISL from: (0,2) to (1,2)
+
+[23/50] Establish intra-orbit ISL from: (1,2) to (2,2)
+
+[25/50] Establish intra-orbit ISL from: (2,2) to (3,2)
+
+[27/50] Establish intra-orbit ISL from: (3,2) to (4,2)
+
+[29/50] Establish intra-orbit ISL from: (4,2) to (0,2)
+
+[33/50] Establish intra-orbit ISL from: (1,3) to (2,3)
+
+[31/50] Establish intra-orbit ISL from: (0,3) to (1,3)
+
+[35/50] Establish intra-orbit ISL from: (2,3) to (3,3)
+
+[39/50] Establish intra-orbit ISL from: (4,3) to (0,3)
+
+[37/50] Establish intra-orbit ISL from: (3,3) to (4,3)
+
+[41/50] Establish intra-orbit ISL from: (0,4) to (1,4)
+
+[43/50] Establish intra-orbit ISL from: (1,4) to (2,4)
+
+[45/50] Establish intra-orbit ISL from: (2,4) to (3,4)
+
+[47/50] Establish intra-orbit ISL from: (3,4) to (4,4)
+
+[49/50] Establish intra-orbit ISL from: (4,4) to (0,4)
+
+fc49c2b0fbf89f2fe4c549ee7351ae59caa75317e97b5f7a53aa1476e5c81ef4
+
+[Create ISL:]docker network create Le_1-0_2-0 --subnet 10.0.3.0/24
+
+4614ba005c65ffde731e650f895220bf6f0da1a4be27aabfe705ba274c53f2ca
+
+[Create ISL:]docker network create Le_2-3_3-3 --subnet 10.0.35.0/24
+
+2455a2ce4083a413d3e7c9606433bcdd081c56a3d8c9a0cb7ab2f95685d88c17
+
+[Create ISL:]docker network create Le_0-3_1-3 --subnet 10.0.31.0/24
+
+b1ae74d428664783d78ff2400c67a148a48c22a7d10ad5d831dcf3315ce8e511
+
+[Create ISL:]docker network create Le_1-2_2-2 --subnet 10.0.23.0/24
+
+3fcff54183d9cff1d3886bc133d22b868d08bf047e9b7bb22c0e3dcbc10fc39b
+
+[Create ISL:]docker network create Le_2-1_3-1 --subnet 10.0.15.0/24
+
+3eb14051391947f39b2abff3e94239aa1292c7c8c446f2ce6c341c8fd6738d3d
+
+[Create ISL:]docker network create Le_2-0_3-0 --subnet 10.0.5.0/24
+
+d388a705b641f6696153232c47efa53318afd4dbf41316f10b353557690de2e1
+
+[Create ISL:]docker network create Le_0-4_1-4 --subnet 10.0.41.0/24
+
+12d7d97ef4d409aeafe4fa827da0cbd23818da2d9d438941dc084a477554e17b
+
+[Create ISL:]docker network create Le_1-3_2-3 --subnet 10.0.33.0/24
+
+6613e0789516d591c5bce794fcbcca39d43fbddf7cbe6cf903d244f9bb7befaa
+
+[Create ISL:]docker network create Le_3-4_4-4 --subnet 10.0.47.0/24
+
+00a8c1fa30e6625c6e1b014127643309af00c4ef9f3cb9919cb3b0b9bf34c2d5
+
+[Create ISL:]docker network create Le_4-0_0-0 --subnet 10.0.9.0/24
+
+eec6609f4a506cb49d81af72ab7da642a9f6c53bfb035cbe7041aaffc49fe848
+
+[Create ISL:]docker network create Le_0-1_1-1 --subnet 10.0.11.0/24
+
+8db89f6b797226c0145cc840bf4211c330914510936c81a7b2ec2eeecf536ea0
+
+[Create ISL:]docker network create Le_0-2_1-2 --subnet 10.0.21.0/24
+
+3088f49f7e2a295b9a90a088b365338d947178fe8119ac5f1f6398aa291b4fdd
+
+[Create ISL:]docker network create Le_2-2_3-2 --subnet 10.0.25.0/24
+
+e454d13c93e3f891c98bff4666fcc38291497467a273b944d8d62cb5c30c5083
+
+[Create ISL:]docker network create Le_0-0_1-0 --subnet 10.0.1.0/24
+
+cb5fd5117d54201f6ef08b1a222718d9aea3403f859e2b6af8d3c5bbdc8901fe
+
+[Create ISL:]docker network create Le_1-4_2-4 --subnet 10.0.43.0/24
+
+ab90a9bdd5532cfba6a2da7ff6977e5742789f682c5e7f6c64e897913a1e4ad6
+
+[Create ISL:]docker network create Le_3-2_4-2 --subnet 10.0.27.0/24
+
+92e0137b6f6b929e592f963c56399ab9689ebb451d36b6c371f96cec64ff10be
+
+[Create ISL:]docker network create Le_4-3_0-3 --subnet 10.0.39.0/24
+
+48b36009c8ce453668dd1359961e46d6153c95eaa17b73585808b43255270e6f
+
+[Create ISL:]docker network create Le_3-3_4-3 --subnet 10.0.37.0/24
+
+bfa5e972da8fa64b9f67c51fcee0958eb607481fa66e818557320e6684bd341f
+
+[Create ISL:]docker network create Le_4-1_0-1 --subnet 10.0.19.0/24
+
+47697aa904abc6b7b5257bc9723bae2b63c18d217cd0edf011004a63d53579bb
+
+[Create ISL:]docker network create Le_3-0_4-0 --subnet 10.0.7.0/24
+
+e1c3e945e3175114f0711552cb62ce853aa2f91e1a1d97ff27c86a71c84c7bcd
+
+[Create ISL:]docker network create Le_1-1_2-1 --subnet 10.0.13.0/24
+
+5c3cb59b7c22c56019de06475888a925db62d3c1a958404d4ba5dbe4f25dfc6e
+
+[Create ISL:]docker network create Le_4-2_0-2 --subnet 10.0.29.0/24
+
+d335c95786698ae1410c2fc6b9768ce1c101d742e8e16490851a94180b74825c
+
+[Create ISL:]docker network create Le_3-1_4-1 --subnet 10.0.17.0/24
+
+cfb6d8ffd3183a7d45fcae5a0db9b1e6077cab3b313e81b3fd69b052a9b4968d
+
+[Create ISL:]docker network create Le_2-4_3-4 --subnet 10.0.45.0/24
+
+06305a5b7a88f717234f5adf255880b8f6dad8d125a3709456546be746a62efa
+
+[Create ISL:]docker network create Le_4-4_0-4 --subnet 10.0.49.0/24
+
+[Add current node:]docker network connect Le_1-0_2-0 594b19a3cf84 --ip 10.0.3.40
+[Add current node:]docker network connect Le_2-3_3-3 3e647034156e --ip 10.0.35.40
+[Add current node:]docker network connect Le_1-2_2-2 1946d9f70fbf --ip 10.0.23.40
+
+[Add current node:]docker network connect Le_0-3_1-3 e2ad2d2f716f --ip 10.0.31.40
+
+[Add current node:]docker network connect Le_2-1_3-1 5b6b7fc9c0b6 --ip 10.0.15.40
+
+[Add current node:]docker network connect Le_0-4_1-4 9288331d6008 --ip 10.0.41.40
+
+[Add current node:]docker network connect Le_1-3_2-3 0fa7d201d0af --ip 10.0.33.40
+
+[Add current node:]docker network connect Le_4-0_0-0 42500f7edec1 --ip 10.0.9.40
+
+[Add current node:]docker network connect Le_3-4_4-4 ee143a3d2bcf --ip 10.0.47.40
+
+[Add current node:]docker network connect Le_0-1_1-1 62c3970102e0 --ip 10.0.11.40
+
+[Add current node:]docker network connect Le_0-2_1-2 4d7f73d661bb --ip 10.0.21.40
+[Add current node:]docker network connect Le_0-0_1-0 b81554f3963c --ip 10.0.1.40
+[Add current node:]docker network connect Le_4-3_0-3 06a2a1451560 --ip 10.0.39.40
+[Add current node:]docker network connect Le_2-0_3-0 c8caf4e15da9 --ip 10.0.5.40
+[Add current node:]docker network connect Le_3-2_4-2 7e280372ebec --ip 10.0.27.40
+[Add current node:]docker network connect Le_4-1_0-1 e0d70ef10883 --ip 10.0.19.40
+[Add current node:]docker network connect Le_3-0_4-0 2dfe0332a986 --ip 10.0.7.40
+[Add current node:]docker network connect Le_2-4_3-4 1c9148c3082b --ip 10.0.45.40
+[Add down node:]docker network connect Le_1-0_2-0 c8caf4e15da9 --ip 10.0.3.10
+Add 10.0.3.40/24 and 10.0.3.10/24 to (1,0) to (2,0)
+[4/50] Establish inter-orbit ISL from: (1,0) to (1,1)
+[Add current node:]docker network connect Le_2-2_3-2 29eadbed92e6 --ip 10.0.25.40
+[Add current node:]docker network connect Le_3-3_4-3 996af474bf57 --ip 10.0.37.40
+[Add down node:]docker network connect Le_2-3_3-3 996af474bf57 --ip 10.0.35.10
+Add 10.0.35.40/24 and 10.0.35.10/24 to (2,3) to (3,3)
+[36/50] Establish inter-orbit ISL from: (2,3) to (2,4)
+fb895ba1bd4a3d2048924253bb32906cece74d7b65dcd30ad6d55b04919af059
+[Create ISL:]docker network create La_1-0_1-1 --subnet 10.0.4.0/24
+[Add down node:]docker network connect Le_0-3_1-3 0fa7d201d0af --ip 10.0.31.10
+Add 10.0.31.40/24 and 10.0.31.10/24 to (0,3) to (1,3)
+[32/50] Establish inter-orbit ISL from: (0,3) to (0,4)
+[Add down node:]docker network connect Le_1-2_2-2 29eadbed92e6 --ip 10.0.23.10
+Add 10.0.23.40/24 and 10.0.23.10/24 to (1,2) to (2,2)
+[24/50] Establish inter-orbit ISL from: (1,2) to (1,3)
+[Add current node:]docker network connect Le_3-1_4-1 cb8b1d91e38d --ip 10.0.17.40
+b839833fad614d2771e0953531dd712318590602b2abfe64ebc7f7242e682ff7
+[Create ISL:]docker network create La_2-3_2-4 --subnet 10.0.36.0/24
+[Add down node:]docker network connect Le_2-1_3-1 cb8b1d91e38d --ip 10.0.15.10
+Add 10.0.15.40/24 and 10.0.15.10/24 to (2,1) to (3,1)
+[16/50] Establish inter-orbit ISL from: (2,1) to (2,2)
+[Add down node:]docker network connect Le_4-0_0-0 b81554f3963c --ip 10.0.9.10
+Add 10.0.9.40/24 and 10.0.9.10/24 to (4,0) to (0,0)
+[10/50] Establish inter-orbit ISL from: (4,0) to (4,1)
+[Add current node:]docker network connect Le_1-4_2-4 541b40cb3679 --ip 10.0.43.40
+[Add down node:]docker network connect Le_4-3_0-3 e2ad2d2f716f --ip 10.0.39.10
+Add 10.0.39.40/24 and 10.0.39.10/24 to (4,3) to (0,3)
+[40/50] Establish inter-orbit ISL from: (4,3) to (4,4)
+[Add down node:]docker network connect Le_4-1_0-1 62c3970102e0 --ip 10.0.19.10
+Add 10.0.19.40/24 and 10.0.19.10/24 to (4,1) to (0,1)
+[20/50] Establish inter-orbit ISL from: (4,1) to (4,2)
+ea8d94eb7e0a05f5e84b6421028b43096950fc5d6e28f41a5ca2fd4fd276e527
+[Create ISL:]docker network create La_0-3_0-4 --subnet 10.0.32.0/24
+[Add current node:]docker network connect Le_1-1_2-1 0cccd0003c6f --ip 10.0.13.40
+[Add down node:]docker network connect Le_0-4_1-4 541b40cb3679 --ip 10.0.41.10
+Add 10.0.41.40/24 and 10.0.41.10/24 to (0,4) to (1,4)
+[42/50] Establish inter-orbit ISL from: (0,4) to (0,0)
+fad8ebffa84881afc19ad977b6718d496121611aa60a1ea885659f90871209ed
+[Create ISL:]docker network create La_1-2_1-3 --subnet 10.0.24.0/24
+[Add current node:]docker network connect Le_4-2_0-2 1556a97dba52 --ip 10.0.29.40
+[Add current node:]docker network connect Le_4-4_0-4 0db562f7af84 --ip 10.0.49.40
+[Add down node:]docker network connect Le_0-1_1-1 0cccd0003c6f --ip 10.0.11.10
+Add 10.0.11.40/24 and 10.0.11.10/24 to (0,1) to (1,1)
+[12/50] Establish inter-orbit ISL from: (0,1) to (0,2)
+1765af013482b7fa002c80ddea8918c617dee00735a53ce38c582d462bd67539
+[Create ISL:]docker network create La_2-1_2-2 --subnet 10.0.16.0/24
+[Add down node:]docker network connect Le_3-4_4-4 0db562f7af84 --ip 10.0.47.10
+Add 10.0.47.40/24 and 10.0.47.10/24 to (3,4) to (4,4)
+[48/50] Establish inter-orbit ISL from: (3,4) to (3,0)
+[Add down node:]docker network connect Le_3-2_4-2 1556a97dba52 --ip 10.0.27.10
+Add 10.0.27.40/24 and 10.0.27.10/24 to (3,2) to (4,2)
+[28/50] Establish inter-orbit ISL from: (3,2) to (3,3)
+[Add down node:]docker network connect Le_2-0_3-0 2dfe0332a986 --ip 10.0.5.10
+Add 10.0.5.40/24 and 10.0.5.10/24 to (2,0) to (3,0)
+[6/50] Establish inter-orbit ISL from: (2,0) to (2,1)
+[Add down node:]docker network connect Le_3-0_4-0 42500f7edec1 --ip 10.0.7.10
+Add 10.0.7.40/24 and 10.0.7.10/24 to (3,0) to (4,0)
+[8/50] Establish inter-orbit ISL from: (3,0) to (3,1)
+[Add down node:]docker network connect Le_2-4_3-4 ee143a3d2bcf --ip 10.0.45.10
+Add 10.0.45.40/24 and 10.0.45.10/24 to (2,4) to (3,4)
+[46/50] Establish inter-orbit ISL from: (2,4) to (2,0)
+[Add down node:]docker network connect Le_2-2_3-2 7e280372ebec --ip 10.0.25.10
+Add 10.0.25.40/24 and 10.0.25.10/24 to (2,2) to (3,2)
+[26/50] Establish inter-orbit ISL from: (2,2) to (2,3)
+[Add down node:]docker network connect Le_3-3_4-3 06a2a1451560 --ip 10.0.37.10
+Add 10.0.37.40/24 and 10.0.37.10/24 to (3,3) to (4,3)
+[38/50] Establish inter-orbit ISL from: (3,3) to (3,4)
+dea98aba992a703b0ec91491142de657d5b3a7c7376199e8746c557ddeec18ae
+[Create ISL:]docker network create La_4-0_4-1 --subnet 10.0.10.0/24
+e7850debf356e3fe4e6728db1893336d6d0e23bc4f6533c5fc5a25aed4c7ee33
+[Create ISL:]docker network create La_4-3_4-4 --subnet 10.0.40.0/24
+0d4a90a46aa91f0f6c2275ce0e7ff53978a267f16edc88f2e30ce5329c0e5641
+[Create ISL:]docker network create La_4-1_4-2 --subnet 10.0.20.0/24
+1e23721d9f8bf289ab33cc96b88518d0d951403fe7055a16639841b81dc4c450
+[Create ISL:]docker network create La_0-4_0-0 --subnet 10.0.42.0/24
+51b644b7903c8483a52f8a95663f6a9d7e885658e11ecec2c4616dabce0c74bd
+[Create ISL:]docker network create La_0-1_0-2 --subnet 10.0.12.0/24
+[Add down node:]docker network connect Le_4-2_0-2 4d7f73d661bb --ip 10.0.29.10
+Add 10.0.29.40/24 and 10.0.29.10/24 to (4,2) to (0,2)
+[30/50] Establish inter-orbit ISL from: (4,2) to (4,3)
+efb03be8a245a952985fdb40875960c157a9b4f9c19f9ff6c239b35806488675
+[Create ISL:]docker network create La_3-4_3-0 --subnet 10.0.48.0/24
+5747ef3aefe3eaf8bf63cad94c22e08b9dec5f48d8e22e7d9e5986083ccb07ea
+[Create ISL:]docker network create La_3-2_3-3 --subnet 10.0.28.0/24
+706697c6326333da706775309641f60bb8e9817a7a4f3e4720edacec91d44409
+[Create ISL:]docker network create La_2-0_2-1 --subnet 10.0.6.0/24
+57573391aeb2e7a26ba055107a8ae9da9cc1f351fa11436db03f8b14837090d4
+[Create ISL:]docker network create La_3-0_3-1 --subnet 10.0.8.0/24
+14de3b3525f57d8eec55a75737a2fed2489d79ca2604ccbdd3d58cb4ba76fdda
+[Create ISL:]docker network create La_2-4_2-0 --subnet 10.0.46.0/24
+9159429330b784b435ef1436a6aece40861c3fc09f3800fd8404baab6064fab2
+[Create ISL:]docker network create La_2-2_2-3 --subnet 10.0.26.0/24
+b6781cf87ddde3d8f672b3236397b5f7730468a5d46dc1894d9493a48d82a3c2
+[Create ISL:]docker network create La_3-3_3-4 --subnet 10.0.38.0/24
+60597d5fc49df9bd4f484233bb7482ee4f903b339c2fc48816e2b91377de42bb
+[Create ISL:]docker network create La_4-2_4-3 --subnet 10.0.30.0/24
+[Add down node:]docker network connect Le_1-3_2-3 3e647034156e --ip 10.0.33.10
+Add 10.0.33.40/24 and 10.0.33.10/24 to (1,3) to (2,3)
+[34/50] Establish inter-orbit ISL from: (1,3) to (1,4)
+[Add current node:]docker network connect La_2-3_2-4 3e647034156e --ip 10.0.36.30
+[Add current node:]docker network connect La_0-3_0-4 e2ad2d2f716f --ip 10.0.32.30
+[Add down node:]docker network connect Le_0-2_1-2 1946d9f70fbf --ip 10.0.21.10
+Add 10.0.21.40/24 and 10.0.21.10/24 to (0,2) to (1,2)
+[22/50] Establish inter-orbit ISL from: (0,2) to (0,3)
+[Add down node:]docker network connect Le_0-0_1-0 594b19a3cf84 --ip 10.0.1.10
+Add 10.0.1.40/24 and 10.0.1.10/24 to (0,0) to (1,0)
+[2/50] Establish inter-orbit ISL from: (0,0) to (0,1)
+[Add current node:]docker network connect La_1-2_1-3 1946d9f70fbf --ip 10.0.24.30
+[Add current node:]docker network connect La_1-0_1-1 594b19a3cf84 --ip 10.0.4.30
+[Add current node:]docker network connect La_4-0_4-1 42500f7edec1 --ip 10.0.10.30
+[Add current node:]docker network connect La_4-3_4-4 06a2a1451560 --ip 10.0.40.30
+[Add down node:]docker network connect Le_3-1_4-1 e0d70ef10883 --ip 10.0.17.10
+Add 10.0.17.40/24 and 10.0.17.10/24 to (3,1) to (4,1)
+[18/50] Establish inter-orbit ISL from: (3,1) to (3,2)
+[Add current node:]docker network connect La_4-1_4-2 e0d70ef10883 --ip 10.0.20.30
+89d1c999ed34cb43621af45161556fc93b8faa1ed902a57a74835fa1dac7ffdb
+[Create ISL:]docker network create La_1-3_1-4 --subnet 10.0.34.0/24
+[Add current node:]docker network connect La_0-1_0-2 62c3970102e0 --ip 10.0.12.30
+[Add current node:]docker network connect La_3-4_3-0 ee143a3d2bcf --ip 10.0.48.30
+[Add current node:]docker network connect La_3-2_3-3 7e280372ebec --ip 10.0.28.30
+[Add current node:]docker network connect La_2-0_2-1 c8caf4e15da9 --ip 10.0.6.30
+[Add current node:]docker network connect La_3-0_3-1 2dfe0332a986 --ip 10.0.8.30
+[Add current node:]docker network connect La_2-2_2-3 29eadbed92e6 --ip 10.0.26.30
+5e1ff35eefc4fa873fc8ac191b0ee776ae1de1598d56a5c508b787bbb6001986
+[Create ISL:]docker network create La_0-2_0-3 --subnet 10.0.22.0/24
+6d5682ed3bc9748a0d757a19b66f8827c426a525480663827c38bd0c466427f0
+[Create ISL:]docker network create La_0-0_0-1 --subnet 10.0.2.0/24
+84ad97d043cf2817442943340833a486a9c89e92a5f6ccd87c73ddb07dd42d5b
+[Create ISL:]docker network create La_3-1_3-2 --subnet 10.0.18.0/24
+[Add down node:]docker network connect Le_4-4_0-4 9288331d6008 --ip 10.0.49.10
+Add 10.0.49.40/24 and 10.0.49.10/24 to (4,4) to (0,4)
+[50/50] Establish inter-orbit ISL from: (4,4) to (4,0)
+[Add right node:]docker network connect La_3-4_3-0 2dfe0332a986 --ip 10.0.48.20
+Add 10.0.48.30/24 and 10.0.48.20/24 to (3,4) to (3,0)
+[Add current node:]docker network connect La_0-4_0-0 9288331d6008 --ip 10.0.42.30
+[Add current node:]docker network connect La_3-3_3-4 996af474bf57 --ip 10.0.38.30
+[Add right node:]docker network connect La_0-3_0-4 9288331d6008 --ip 10.0.32.20
+Add 10.0.32.30/24 and 10.0.32.20/24 to (0,3) to (0,4)
+[Add down node:]docker network connect Le_1-1_2-1 5b6b7fc9c0b6 --ip 10.0.13.10
+Add 10.0.13.40/24 and 10.0.13.10/24 to (1,1) to (2,1)
+[14/50] Establish inter-orbit ISL from: (1,1) to (1,2)
+[Add right node:]docker network connect La_1-0_1-1 0cccd0003c6f --ip 10.0.4.20
+Add 10.0.4.30/24 and 10.0.4.20/24 to (1,0) to (1,1)
+[Add right node:]docker network connect La_4-0_4-1 e0d70ef10883 --ip 10.0.10.20
+Add 10.0.10.30/24 and 10.0.10.20/24 to (4,0) to (4,1)
+[Add right node:]docker network connect La_4-3_4-4 0db562f7af84 --ip 10.0.40.20
+Add 10.0.40.30/24 and 10.0.40.20/24 to (4,3) to (4,4)
+[Add current node:]docker network connect La_2-4_2-0 1c9148c3082b --ip 10.0.46.30
+[Add down node:]docker network connect Le_1-4_2-4 1c9148c3082b --ip 10.0.43.10
+Add 10.0.43.40/24 and 10.0.43.10/24 to (1,4) to (2,4)
+[44/50] Establish inter-orbit ISL from: (1,4) to (1,0)
+[Add current node:]docker network connect La_2-1_2-2 5b6b7fc9c0b6 --ip 10.0.16.30
+[Add right node:]docker network connect La_3-2_3-3 996af474bf57 --ip 10.0.28.20
+Add 10.0.28.30/24 and 10.0.28.20/24 to (3,2) to (3,3)
+[Add right node:]docker network connect La_2-0_2-1 5b6b7fc9c0b6 --ip 10.0.6.20
+Add 10.0.6.30/24 and 10.0.6.20/24 to (2,0) to (2,1)
+[Add right node:]docker network connect La_2-3_2-4 1c9148c3082b --ip 10.0.36.20
+Add 10.0.36.30/24 and 10.0.36.20/24 to (2,3) to (2,4)
+[Add current node:]docker network connect La_4-2_4-3 1556a97dba52 --ip 10.0.30.30
+[Add right node:]docker network connect La_2-2_2-3 3e647034156e --ip 10.0.26.20
+Add 10.0.26.30/24 and 10.0.26.20/24 to (2,2) to (2,3)
+[Add right node:]docker network connect La_1-2_1-3 0fa7d201d0af --ip 10.0.24.20
+Add 10.0.24.30/24 and 10.0.24.20/24 to (1,2) to (1,3)
+[Add right node:]docker network connect La_4-1_4-2 1556a97dba52 --ip 10.0.20.20
+Add 10.0.20.30/24 and 10.0.20.20/24 to (4,1) to (4,2)
+[Add right node:]docker network connect La_0-1_0-2 4d7f73d661bb --ip 10.0.12.20
+Add 10.0.12.30/24 and 10.0.12.20/24 to (0,1) to (0,2)
+[Add current node:]docker network connect La_0-2_0-3 4d7f73d661bb --ip 10.0.22.30
+[Add right node:]docker network connect La_3-0_3-1 cb8b1d91e38d --ip 10.0.8.20
+Add 10.0.8.30/24 and 10.0.8.20/24 to (3,0) to (3,1)
+[Add current node:]docker network connect La_1-3_1-4 0fa7d201d0af --ip 10.0.34.30
+[Add current node:]docker network connect La_3-1_3-2 cb8b1d91e38d --ip 10.0.18.30
+88ed0cda3ed90879cd0075e243c5797717c8cebc46cf73267d81370b46fa9a74
+[Create ISL:]docker network create La_4-4_4-0 --subnet 10.0.50.0/24
+a05dbf6617644988fcaae46d7492afe29c6189e4a1bafe10afc66b95e5e37f83
+[Create ISL:]docker network create La_1-1_1-2 --subnet 10.0.14.0/24
+6f6ab17e2e26bef4ff5c35cbdbaa8b83f0aa7cacd57b931b17156e99a72df5d5
+[Create ISL:]docker network create La_1-4_1-0 --subnet 10.0.44.0/24
+[Add current node:]docker network connect La_0-0_0-1 b81554f3963c --ip 10.0.2.30
+[Add right node:]docker network connect La_0-4_0-0 b81554f3963c --ip 10.0.42.20
+Add 10.0.42.30/24 and 10.0.42.20/24 to (0,4) to (0,0)
+[Add right node:]docker network connect La_3-3_3-4 ee143a3d2bcf --ip 10.0.38.20
+Add 10.0.38.30/24 and 10.0.38.20/24 to (3,3) to (3,4)
+[Add right node:]docker network connect La_2-4_2-0 c8caf4e15da9 --ip 10.0.46.20
+Add 10.0.46.30/24 and 10.0.46.20/24 to (2,4) to (2,0)
+[Add current node:]docker network connect La_4-4_4-0 0db562f7af84 --ip 10.0.50.30
+[Add current node:]docker network connect La_1-1_1-2 0cccd0003c6f --ip 10.0.14.30
+[Add right node:]docker network connect La_2-1_2-2 29eadbed92e6 --ip 10.0.16.20
+Add 10.0.16.30/24 and 10.0.16.20/24 to (2,1) to (2,2)
+[Add right node:]docker network connect La_4-2_4-3 06a2a1451560 --ip 10.0.30.20
+Add 10.0.30.30/24 and 10.0.30.20/24 to (4,2) to (4,3)
+[Add right node:]docker network connect La_0-2_0-3 e2ad2d2f716f --ip 10.0.22.20
+Add 10.0.22.30/24 and 10.0.22.20/24 to (0,2) to (0,3)
+[Add right node:]docker network connect La_3-1_3-2 7e280372ebec --ip 10.0.18.20
+Add 10.0.18.30/24 and 10.0.18.20/24 to (3,1) to (3,2)
+[Add right node:]docker network connect La_0-0_0-1 62c3970102e0 --ip 10.0.2.20
+Add 10.0.2.30/24 and 10.0.2.20/24 to (0,0) to (0,1)
+[Add right node:]docker network connect La_1-3_1-4 541b40cb3679 --ip 10.0.34.20
+Add 10.0.34.30/24 and 10.0.34.20/24 to (1,3) to (1,4)
+[Add current node:]docker network connect La_1-4_1-0 541b40cb3679 --ip 10.0.44.30
+[Add right node:]docker network connect La_4-4_4-0 42500f7edec1 --ip 10.0.50.20
+Add 10.0.50.30/24 and 10.0.50.20/24 to (4,4) to (4,0)
+[Add right node:]docker network connect La_1-1_1-2 1946d9f70fbf --ip 10.0.14.20
+Add 10.0.14.30/24 and 10.0.14.20/24 to (1,1) to (1,2)
+[Add right node:]docker network connect La_1-4_1-0 594b19a3cf84 --ip 10.0.44.20
+Add 10.0.44.30/24 and 10.0.44.20/24 to (1,4) to (1,0)
+6d034e974f68d090255814538f67d9b395a0c8acd4efdb7a91ee7f20e077b364
+[Create GSL:]docker network create GSL_6-26 --subnet 9.1.6.0/24
+[Add current node:]docker network connect GSL_6-26 62c3970102e0 --ip 9.1.6.50
+[Add right node:]docker network connect GSL_6-26 d5b2822cf60b --ip 9.1.6.60
+0549d9a1c8857e1e4545d5871901e353cd7f743366e989c6ee801ae3afa01f14
+[Create GSL:]docker network create GSL_6-27 --subnet 9.2.6.0/24
+[Add current node:]docker network connect GSL_6-27 62c3970102e0 --ip 9.2.6.50
+[Add right node:]docker network connect GSL_6-27 84cddf627c78 --ip 9.2.6.60
+af921f243b7960694e3d6859373449d19a53e66d6f36fa19d0d2082f19140247
+[Create GS network:]docker network create GS_26 --subnet 9.26.26.10/24
+[Add current node:]docker network connect GS_26 d5b2822cf60b --ip 9.26.26.10
+1cf0fc9c97fd83075023ec981dc1ed99deb80aaead35d590301400cecfacd6a8
+[Create GS network:]docker network create GS_27 --subnet 9.27.27.10/24
+[Add current node:]docker network connect GS_27 84cddf627c78 --ip 9.27.27.10
+__STN_LINK_EXIT=0
+[LINK-DIAG] Container networks and IPv4 interfaces before routing:
+=== ovs_container_1 ===
+
+{"La_0-0_0-1":{"IPAMConfig":{"IPv4Address":"10.0.2.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6d5682ed3bc9748a0d757a19b66f8827c426a525480663827c38bd0c466427f0","EndpointID":"240126a6310272d8d70a4131e841ed6f5fdaddb598f7faab6264cca2f6f10700","Gateway":"10.0.2.1","IPAddress":"10.0.2.30","MacAddress":"3e:5d:3b:df:1c:b9","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_1","b81554f3963c"]},"La_0-4_0-0":{"IPAMConfig":{"IPv4Address":"10.0.42.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"1e23721d9f8bf289ab33cc96b88518d0d951403fe7055a16639841b81dc4c450","EndpointID":"f99a5df36ac52610dd74a86a62b4c50896a0ba770e690e274ddca25514db3c6a","Gateway":"10.0.42.1","IPAddress":"10.0.42.20","MacAddress":"96:0a:7b:56:e3:00","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_1","b81554f3963c"]},"Le_0-0_1-0":{"IPAMConfig":{"IPv4Address":"10.0.1.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e454d13c93e3f891c98bff4666fcc38291497467a273b944d8d62cb5c30c5083","EndpointID":"6b99541fcda424cbdb179e0aec35f6c4910389a58ee446a545e00ca1337180fa","Gateway":"10.0.1.1","IPAddress":"10.0.1.40","MacAddress":"5a:89:92:fd:33:2d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_1","b81554f3963c"]},"Le_4-0_0-0":{"IPAMConfig":{"IPv4Address":"10.0.9.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"00a8c1fa30e6625c6e1b014127643309af00c4ef9f3cb9919cb3b0b9bf34c2d5","EndpointID":"da72a25ebcc5d0cf4d36ae5b658e688345f92a00fb3cf3af7315e8a34ae8d082","Gateway":"10.0.9.1","IPAddress":"10.0.9.10","MacAddress":"d2:9d:b9:16:ed:99","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_1","b81554f3963c"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"7dce9439cadb1f6e647487ceae792ca686937f3f0716462dbbb68889553852da","Gateway":"172.17.0.1","IPAddress":"172.17.0.27","MacAddress":"6e:73:65:e7:26:83","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_1","b81554f3963c"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.27/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B1-eth2    inet 10.0.1.40/24 brd 10.0.1.255 scope global B1-eth2\       valid_lft forever preferred_lft forever
+
+4: B1-eth5    inet 10.0.9.10/24 brd 10.0.9.255 scope global B1-eth5\       valid_lft forever preferred_lft forever
+
+5: B1-eth6    inet 10.0.2.30/24 brd 10.0.2.255 scope global B1-eth6\       valid_lft forever preferred_lft forever
+
+6: B1-eth21    inet 10.0.42.20/24 brd 10.0.42.255 scope global B1-eth21\       valid_lft forever preferred_lft forever
+
+=== ovs_container_2 ===
+
+{"La_1-0_1-1":{"IPAMConfig":{"IPv4Address":"10.0.4.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fb895ba1bd4a3d2048924253bb32906cece74d7b65dcd30ad6d55b04919af059","EndpointID":"8bdd1bbbaa3ea1895c41ce5312f413137493530ae7849e2f660b0232823a265f","Gateway":"10.0.4.1","IPAddress":"10.0.4.30","MacAddress":"32:f2:72:6e:87:7e","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_2","594b19a3cf84"]},"La_1-4_1-0":{"IPAMConfig":{"IPv4Address":"10.0.44.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6f6ab17e2e26bef4ff5c35cbdbaa8b83f0aa7cacd57b931b17156e99a72df5d5","EndpointID":"dccf361d314d935e5c1175e251648b62087257fc8f3852659a62db40c0c00125","Gateway":"10.0.44.1","IPAddress":"10.0.44.20","MacAddress":"92:4b:ee:69:9a:67","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_2","594b19a3cf84"]},"Le_0-0_1-0":{"IPAMConfig":{"IPv4Address":"10.0.1.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e454d13c93e3f891c98bff4666fcc38291497467a273b944d8d62cb5c30c5083","EndpointID":"eb5a5cd9bd002b583b2794a2e8603c2aa1e834cc4a492571b22b82228fadb0da","Gateway":"10.0.1.1","IPAddress":"10.0.1.10","MacAddress":"c6:46:f2:85:a2:7c","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_2","594b19a3cf84"]},"Le_1-0_2-0":{"IPAMConfig":{"IPv4Address":"10.0.3.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fc49c2b0fbf89f2fe4c549ee7351ae59caa75317e97b5f7a53aa1476e5c81ef4","EndpointID":"e7b568256c72c2409af1971a95c4da723fadb6cbb01ff4b7cf38f5476afe8fed","Gateway":"10.0.3.1","IPAddress":"10.0.3.40","MacAddress":"22:1f:5b:a2:6f:49","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_2","594b19a3cf84"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"d8e65c737fa7d39fa50fcdc68178741bb595d496fd00c3bc39baa07e16048804","Gateway":"172.17.0.1","IPAddress":"172.17.0.25","MacAddress":"36:f6:82:83:a0:e7","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_2","594b19a3cf84"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.25/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B2-eth3    inet 10.0.3.40/24 brd 10.0.3.255 scope global B2-eth3\       valid_lft forever preferred_lft forever
+
+4: B2-eth1    inet 10.0.1.10/24 brd 10.0.1.255 scope global B2-eth1\       valid_lft forever preferred_lft forever
+
+5: B2-eth7    inet 10.0.4.30/24 brd 10.0.4.255 scope global B2-eth7\       valid_lft forever preferred_lft forever
+
+6: B2-eth22    inet 10.0.44.20/24 brd 10.0.44.255 scope global B2-eth22\       valid_lft forever preferred_lft forever
+
+=== ovs_container_3 ===
+
+{"La_2-0_2-1":{"IPAMConfig":{"IPv4Address":"10.0.6.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"706697c6326333da706775309641f60bb8e9817a7a4f3e4720edacec91d44409","EndpointID":"9728532c4ccf8886951a263de025c39ead60c30f8154f1ec0489b3755bea625f","Gateway":"10.0.6.1","IPAddress":"10.0.6.30","MacAddress":"3e:00:23:5b:a8:a0","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_3","c8caf4e15da9"]},"La_2-4_2-0":{"IPAMConfig":{"IPv4Address":"10.0.46.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"14de3b3525f57d8eec55a75737a2fed2489d79ca2604ccbdd3d58cb4ba76fdda","EndpointID":"897fff36cd20c2bcc061f6938ff4318842cc30c64fae1e64f119e487729f8fc4","Gateway":"10.0.46.1","IPAddress":"10.0.46.20","MacAddress":"b2:ed:dc:c9:26:7d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_3","c8caf4e15da9"]},"Le_1-0_2-0":{"IPAMConfig":{"IPv4Address":"10.0.3.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fc49c2b0fbf89f2fe4c549ee7351ae59caa75317e97b5f7a53aa1476e5c81ef4","EndpointID":"3cc73a9d7e3697a9b39c57ec4935d0cbda89a7f0ce6d12e3b849378bc9f98b3f","Gateway":"10.0.3.1","IPAddress":"10.0.3.10","MacAddress":"56:0e:63:96:d6:aa","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_3","c8caf4e15da9"]},"Le_2-0_3-0":{"IPAMConfig":{"IPv4Address":"10.0.5.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3eb14051391947f39b2abff3e94239aa1292c7c8c446f2ce6c341c8fd6738d3d","EndpointID":"dbdba70ae288d634a56f367fcf998b17e1906c0b0f95784b6bfb04e65156119d","Gateway":"10.0.5.1","IPAddress":"10.0.5.40","MacAddress":"96:14:0d:94:c7:82","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_3","c8caf4e15da9"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"02a82a3eed825c3ac055b51cc7b69e7efea00f8fe0a009978be6d7bbf335bd06","Gateway":"172.17.0.1","IPAddress":"172.17.0.24","MacAddress":"ae:7c:d1:80:99:c3","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_3","c8caf4e15da9"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.24/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B3-eth4    inet 10.0.5.40/24 brd 10.0.5.255 scope global B3-eth4\       valid_lft forever preferred_lft forever
+
+4: B3-eth2    inet 10.0.3.10/24 brd 10.0.3.255 scope global B3-eth2\       valid_lft forever preferred_lft forever
+
+5: B3-eth8    inet 10.0.6.30/24 brd 10.0.6.255 scope global B3-eth8\       valid_lft forever preferred_lft forever
+
+6: B3-eth23    inet 10.0.46.20/24 brd 10.0.46.255 scope global B3-eth23\       valid_lft forever preferred_lft forever
+
+=== ovs_container_4 ===
+
+{"La_3-0_3-1":{"IPAMConfig":{"IPv4Address":"10.0.8.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"57573391aeb2e7a26ba055107a8ae9da9cc1f351fa11436db03f8b14837090d4","EndpointID":"4991ee68d2e462488a2cae055289e3a4564796f4727cccef6ff135150f1c8426","Gateway":"10.0.8.1","IPAddress":"10.0.8.30","MacAddress":"4a:53:ec:9e:49:5d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_4","2dfe0332a986"]},"La_3-4_3-0":{"IPAMConfig":{"IPv4Address":"10.0.48.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"efb03be8a245a952985fdb40875960c157a9b4f9c19f9ff6c239b35806488675","EndpointID":"ae50f730fe099abb580a1f138d3454ef5903d583828b001f98f58ef8b6592b37","Gateway":"10.0.48.1","IPAddress":"10.0.48.20","MacAddress":"da:a8:48:ef:3a:20","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_4","2dfe0332a986"]},"Le_2-0_3-0":{"IPAMConfig":{"IPv4Address":"10.0.5.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3eb14051391947f39b2abff3e94239aa1292c7c8c446f2ce6c341c8fd6738d3d","EndpointID":"8c381941f87627896014fad2ed01375541e5038d3f1c54ca573559fc01512b69","Gateway":"10.0.5.1","IPAddress":"10.0.5.10","MacAddress":"7a:55:32:4e:a8:56","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_4","2dfe0332a986"]},"Le_3-0_4-0":{"IPAMConfig":{"IPv4Address":"10.0.7.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"47697aa904abc6b7b5257bc9723bae2b63c18d217cd0edf011004a63d53579bb","EndpointID":"b0a9028f85c7b1ec94974cd917573a585db267fe47d29a2a2812d33f10641c59","Gateway":"10.0.7.1","IPAddress":"10.0.7.40","MacAddress":"9e:45:94:65:5d:eb","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_4","2dfe0332a986"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"ca022861767b921b66dd0ba3f12396672a5ef92806ebe12470340e933a9dde66","Gateway":"172.17.0.1","IPAddress":"172.17.0.19","MacAddress":"4a:a2:7a:49:c9:c2","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_4","2dfe0332a986"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.19/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B4-eth5    inet 10.0.7.40/24 brd 10.0.7.255 scope global B4-eth5\       valid_lft forever preferred_lft forever
+
+4: B4-eth3    inet 10.0.5.10/24 brd 10.0.5.255 scope global B4-eth3\       valid_lft forever preferred_lft forever
+
+5: B4-eth9    inet 10.0.8.30/24 brd 10.0.8.255 scope global B4-eth9\       valid_lft forever preferred_lft forever
+
+6: B4-eth24    inet 10.0.48.20/24 brd 10.0.48.255 scope global B4-eth24\       valid_lft forever preferred_lft forever
+
+=== ovs_container_5 ===
+
+{"La_4-0_4-1":{"IPAMConfig":{"IPv4Address":"10.0.10.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"dea98aba992a703b0ec91491142de657d5b3a7c7376199e8746c557ddeec18ae","EndpointID":"bd643dbdc074815afe2a6d782555df4da388b43e61fda187a169833f385e9286","Gateway":"10.0.10.1","IPAddress":"10.0.10.30","MacAddress":"86:63:52:80:db:bb","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_5","42500f7edec1"]},"La_4-4_4-0":{"IPAMConfig":{"IPv4Address":"10.0.50.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"88ed0cda3ed90879cd0075e243c5797717c8cebc46cf73267d81370b46fa9a74","EndpointID":"68518272e6499751acb870426519a185a2e542728c0af9183a39a2300dae97aa","Gateway":"10.0.50.1","IPAddress":"10.0.50.20","MacAddress":"a2:03:fc:a0:1a:48","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_5","42500f7edec1"]},"Le_3-0_4-0":{"IPAMConfig":{"IPv4Address":"10.0.7.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"47697aa904abc6b7b5257bc9723bae2b63c18d217cd0edf011004a63d53579bb","EndpointID":"2f1eef45a31f69ab5d80b2975d532e0d7323178738c8da7c7988b11182e03f6a","Gateway":"10.0.7.1","IPAddress":"10.0.7.10","MacAddress":"3e:b8:34:44:fc:bd","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_5","42500f7edec1"]},"Le_4-0_0-0":{"IPAMConfig":{"IPv4Address":"10.0.9.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"00a8c1fa30e6625c6e1b014127643309af00c4ef9f3cb9919cb3b0b9bf34c2d5","EndpointID":"f2a04fe83c6450efe8f66a8ec9bee86149372a4f6a8b6eac32e771c54dbe3ae1","Gateway":"10.0.9.1","IPAddress":"10.0.9.40","MacAddress":"96:24:1c:4e:0f:da","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_5","42500f7edec1"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"6925f79a5933831e4e114ebd0d7855f2ed3622a234596b40486bc1e60605628a","Gateway":"172.17.0.1","IPAddress":"172.17.0.16","MacAddress":"3e:be:2a:8a:e2:61","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_5","42500f7edec1"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.16/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B5-eth1    inet 10.0.9.40/24 brd 10.0.9.255 scope global B5-eth1\       valid_lft forever preferred_lft forever
+
+4: B5-eth4    inet 10.0.7.10/24 brd 10.0.7.255 scope global B5-eth4\       valid_lft forever preferred_lft forever
+
+5: B5-eth10    inet 10.0.10.30/24 brd 10.0.10.255 scope global B5-eth10\       valid_lft forever preferred_lft forever
+
+6: B5-eth25    inet 10.0.50.20/24 brd 10.0.50.255 scope global B5-eth25\       valid_lft forever preferred_lft forever
+
+=== ovs_container_6 ===
+
+{"GSL_6-26":{"IPAMConfig":{"IPv4Address":"9.1.6.50"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6d034e974f68d090255814538f67d9b395a0c8acd4efdb7a91ee7f20e077b364","EndpointID":"5c680708d0a553ae83e0f12af7b4abd0dc93a0fd97b3eb7ee3dd6ed927addda9","Gateway":"9.1.6.1","IPAddress":"9.1.6.50","MacAddress":"8a:e5:29:da:42:9a","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"GSL_6-27":{"IPAMConfig":{"IPv4Address":"9.2.6.50"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"0549d9a1c8857e1e4545d5871901e353cd7f743366e989c6ee801ae3afa01f14","EndpointID":"94317db4f1b96edb989d0c7314dceea4a3aa9c2dcd76ed3c1ae57bac14e4c8fd","Gateway":"9.2.6.1","IPAddress":"9.2.6.50","MacAddress":"16:1c:82:11:e5:4f","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"La_0-0_0-1":{"IPAMConfig":{"IPv4Address":"10.0.2.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6d5682ed3bc9748a0d757a19b66f8827c426a525480663827c38bd0c466427f0","EndpointID":"8ae014ec7dd6a126218df0a347b22533a6f254cf494323302463710a028e35da","Gateway":"10.0.2.1","IPAddress":"10.0.2.20","MacAddress":"36:37:0f:d9:3b:2b","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"La_0-1_0-2":{"IPAMConfig":{"IPv4Address":"10.0.12.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"51b644b7903c8483a52f8a95663f6a9d7e885658e11ecec2c4616dabce0c74bd","EndpointID":"178e4e8d9428d717a659197a667b725a0876e8f21b4e2a2ecb2dca5d6a2627cc","Gateway":"10.0.12.1","IPAddress":"10.0.12.30","MacAddress":"7a:e3:3e:10:7d:18","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"Le_0-1_1-1":{"IPAMConfig":{"IPv4Address":"10.0.11.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"eec6609f4a506cb49d81af72ab7da642a9f6c53bfb035cbe7041aaffc49fe848","EndpointID":"db7d19479b9c6afb49e47cf0e1f6c16c23eac8c793d58bfb227734787708a55f","Gateway":"10.0.11.1","IPAddress":"10.0.11.40","MacAddress":"92:e5:6a:d4:a6:6b","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"Le_4-1_0-1":{"IPAMConfig":{"IPv4Address":"10.0.19.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"bfa5e972da8fa64b9f67c51fcee0958eb607481fa66e818557320e6684bd341f","EndpointID":"5d7a2dab2d9d882a49ff9456ae39d917d38ea3732b17757be47a4d904d60ccd5","Gateway":"10.0.19.1","IPAddress":"10.0.19.10","MacAddress":"22:06:41:48:12:c5","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"93b62cbfe6e8bb53dce2874a72f7e752f67c0bd551944489be53bef2da9a3a83","Gateway":"172.17.0.1","IPAddress":"172.17.0.21","MacAddress":"d2:d9:51:08:ba:e6","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_6","62c3970102e0"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.21/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B6-eth7    inet 10.0.11.40/24 brd 10.0.11.255 scope global B6-eth7\       valid_lft forever preferred_lft forever
+
+4: B6-eth10    inet 10.0.19.10/24 brd 10.0.19.255 scope global B6-eth10\       valid_lft forever preferred_lft forever
+
+5: B6-eth11    inet 10.0.12.30/24 brd 10.0.12.255 scope global B6-eth11\       valid_lft forever preferred_lft forever
+
+6: B6-eth1    inet 10.0.2.20/24 brd 10.0.2.255 scope global B6-eth1\       valid_lft forever preferred_lft forever
+
+7: B6-eth26    inet 9.1.6.50/24 brd 9.1.6.255 scope global B6-eth26\       valid_lft forever preferred_lft forever
+
+8: B6-eth27    inet 9.2.6.50/24 brd 9.2.6.255 scope global B6-eth27\       valid_lft forever preferred_lft forever
+
+=== ovs_container_7 ===
+
+{"La_1-0_1-1":{"IPAMConfig":{"IPv4Address":"10.0.4.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fb895ba1bd4a3d2048924253bb32906cece74d7b65dcd30ad6d55b04919af059","EndpointID":"9cc243e714106f6a8ad4fe458c464203eb273856ede648d07b77e1ddd9bb2652","Gateway":"10.0.4.1","IPAddress":"10.0.4.20","MacAddress":"32:97:83:34:f5:78","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_7","0cccd0003c6f"]},"La_1-1_1-2":{"IPAMConfig":{"IPv4Address":"10.0.14.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"a05dbf6617644988fcaae46d7492afe29c6189e4a1bafe10afc66b95e5e37f83","EndpointID":"2a0d5de02ed43d03002fde761e15d368cc86e02c170b953760e28b8e3f9e654f","Gateway":"10.0.14.1","IPAddress":"10.0.14.30","MacAddress":"2e:1d:99:6b:5b:2b","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_7","0cccd0003c6f"]},"Le_0-1_1-1":{"IPAMConfig":{"IPv4Address":"10.0.11.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"eec6609f4a506cb49d81af72ab7da642a9f6c53bfb035cbe7041aaffc49fe848","EndpointID":"4095150227d48cdb980fdabf71194f602b7abc4304368c0703640600c91ce72e","Gateway":"10.0.11.1","IPAddress":"10.0.11.10","MacAddress":"fa:72:48:34:3a:b3","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_7","0cccd0003c6f"]},"Le_1-1_2-1":{"IPAMConfig":{"IPv4Address":"10.0.13.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e1c3e945e3175114f0711552cb62ce853aa2f91e1a1d97ff27c86a71c84c7bcd","EndpointID":"107be3e0ea5fcc4c1e2a1a7135182084c698c67cd6f6db519953c2fb8068f729","Gateway":"10.0.13.1","IPAddress":"10.0.13.40","MacAddress":"6a:0b:94:e0:e2:54","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_7","0cccd0003c6f"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"5d8e0474d6c52a83c14e79baf5accc6dc1a12517f0c8729311f1d4dbd1909104","Gateway":"172.17.0.1","IPAddress":"172.17.0.28","MacAddress":"e6:99:9d:2b:b1:03","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_7","0cccd0003c6f"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.28/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B7-eth8    inet 10.0.13.40/24 brd 10.0.13.255 scope global B7-eth8\       valid_lft forever preferred_lft forever
+
+4: B7-eth6    inet 10.0.11.10/24 brd 10.0.11.255 scope global B7-eth6\       valid_lft forever preferred_lft forever
+
+5: B7-eth2    inet 10.0.4.20/24 brd 10.0.4.255 scope global B7-eth2\       valid_lft forever preferred_lft forever
+
+6: B7-eth12    inet 10.0.14.30/24 brd 10.0.14.255 scope global B7-eth12\       valid_lft forever preferred_lft forever
+
+=== ovs_container_8 ===
+
+{"La_2-0_2-1":{"IPAMConfig":{"IPv4Address":"10.0.6.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"706697c6326333da706775309641f60bb8e9817a7a4f3e4720edacec91d44409","EndpointID":"9b1fa710893c69156bbecda161b641f52dba9f495b8bd2dbd2889a8df085baf4","Gateway":"10.0.6.1","IPAddress":"10.0.6.20","MacAddress":"be:e3:77:6b:8f:fa","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_8","5b6b7fc9c0b6"]},"La_2-1_2-2":{"IPAMConfig":{"IPv4Address":"10.0.16.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"1765af013482b7fa002c80ddea8918c617dee00735a53ce38c582d462bd67539","EndpointID":"2a0b1e1dd1fe709b72482b76bb29b1193c8db03d1325650288f90e3180b12559","Gateway":"10.0.16.1","IPAddress":"10.0.16.30","MacAddress":"a6:eb:70:66:d5:cc","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_8","5b6b7fc9c0b6"]},"Le_1-1_2-1":{"IPAMConfig":{"IPv4Address":"10.0.13.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e1c3e945e3175114f0711552cb62ce853aa2f91e1a1d97ff27c86a71c84c7bcd","EndpointID":"dbbfbe96714d60ee4deb17943851149e276bb5504a8f8b9ca2e70a539f983c51","Gateway":"10.0.13.1","IPAddress":"10.0.13.10","MacAddress":"d2:f2:98:2e:92:46","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_8","5b6b7fc9c0b6"]},"Le_2-1_3-1":{"IPAMConfig":{"IPv4Address":"10.0.15.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3fcff54183d9cff1d3886bc133d22b868d08bf047e9b7bb22c0e3dcbc10fc39b","EndpointID":"981e3d648b36d53af487ec2b2cc882e023fa5cd0a18eff566ed4e42991e519d1","Gateway":"10.0.15.1","IPAddress":"10.0.15.40","MacAddress":"8a:36:2b:91:92:c4","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_8","5b6b7fc9c0b6"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"cb5c13c9b28f9d648dd4f240217334b2f9be3ad18ff938d3379635339511df4f","Gateway":"172.17.0.1","IPAddress":"172.17.0.26","MacAddress":"d6:1f:4d:42:a3:9d","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_8","5b6b7fc9c0b6"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.26/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B8-eth9    inet 10.0.15.40/24 brd 10.0.15.255 scope global B8-eth9\       valid_lft forever preferred_lft forever
+
+4: B8-eth7    inet 10.0.13.10/24 brd 10.0.13.255 scope global B8-eth7\       valid_lft forever preferred_lft forever
+
+5: B8-eth13    inet 10.0.16.30/24 brd 10.0.16.255 scope global B8-eth13\       valid_lft forever preferred_lft forever
+
+6: B8-eth3    inet 10.0.6.20/24 brd 10.0.6.255 scope global B8-eth3\       valid_lft forever preferred_lft forever
+
+=== ovs_container_9 ===
+
+{"La_3-0_3-1":{"IPAMConfig":{"IPv4Address":"10.0.8.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"57573391aeb2e7a26ba055107a8ae9da9cc1f351fa11436db03f8b14837090d4","EndpointID":"1597f9deb4c87950fb40cbacd3695575d7d9e2db2baf4a283ddecd0dd93d0875","Gateway":"10.0.8.1","IPAddress":"10.0.8.20","MacAddress":"06:a0:9f:b4:44:39","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_9","cb8b1d91e38d"]},"La_3-1_3-2":{"IPAMConfig":{"IPv4Address":"10.0.18.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"84ad97d043cf2817442943340833a486a9c89e92a5f6ccd87c73ddb07dd42d5b","EndpointID":"2cffccb8e1341c143016205bc6a969e5d55eee1e413489423beb41ef9cf8cf8a","Gateway":"10.0.18.1","IPAddress":"10.0.18.30","MacAddress":"96:8c:92:f4:52:b2","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_9","cb8b1d91e38d"]},"Le_2-1_3-1":{"IPAMConfig":{"IPv4Address":"10.0.15.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3fcff54183d9cff1d3886bc133d22b868d08bf047e9b7bb22c0e3dcbc10fc39b","EndpointID":"6a0170deee0a0dc0e161360871cfaeda55633439691c943516796871cb49f4cd","Gateway":"10.0.15.1","IPAddress":"10.0.15.10","MacAddress":"3e:d6:b3:ff:b1:e6","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_9","cb8b1d91e38d"]},"Le_3-1_4-1":{"IPAMConfig":{"IPv4Address":"10.0.17.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"d335c95786698ae1410c2fc6b9768ce1c101d742e8e16490851a94180b74825c","EndpointID":"377cfa933f977a2b53492035b24831933dbcd6cb79d51615e62f54efb3e6a267","Gateway":"10.0.17.1","IPAddress":"10.0.17.40","MacAddress":"4e:5b:bb:55:1e:09","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_9","cb8b1d91e38d"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"16df9d52a91a848edf89509f656fa38b245bad565e5319783f0c1687c42571eb","Gateway":"172.17.0.1","IPAddress":"172.17.0.23","MacAddress":"46:97:e7:07:ea:3c","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_9","cb8b1d91e38d"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.23/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B9-eth10    inet 10.0.17.40/24 brd 10.0.17.255 scope global B9-eth10\       valid_lft forever preferred_lft forever
+
+4: B9-eth8    inet 10.0.15.10/24 brd 10.0.15.255 scope global B9-eth8\       valid_lft forever preferred_lft forever
+
+5: B9-eth4    inet 10.0.8.20/24 brd 10.0.8.255 scope global B9-eth4\       valid_lft forever preferred_lft forever
+
+6: B9-eth14    inet 10.0.18.30/24 brd 10.0.18.255 scope global B9-eth14\       valid_lft forever preferred_lft forever
+
+=== ovs_container_10 ===
+
+{"La_4-0_4-1":{"IPAMConfig":{"IPv4Address":"10.0.10.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"dea98aba992a703b0ec91491142de657d5b3a7c7376199e8746c557ddeec18ae","EndpointID":"af35fc5053e202f9bacb658bf293eeac66d0d553b95b9ee1045778d94deaf16c","Gateway":"10.0.10.1","IPAddress":"10.0.10.20","MacAddress":"82:4f:3e:cf:e0:89","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_10","e0d70ef10883"]},"La_4-1_4-2":{"IPAMConfig":{"IPv4Address":"10.0.20.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"0d4a90a46aa91f0f6c2275ce0e7ff53978a267f16edc88f2e30ce5329c0e5641","EndpointID":"cfc963b80cfbba55b3972b8f665b6c0b27050449ae14922fd77e7edc689b22dd","Gateway":"10.0.20.1","IPAddress":"10.0.20.30","MacAddress":"16:c0:43:21:ba:5a","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_10","e0d70ef10883"]},"Le_3-1_4-1":{"IPAMConfig":{"IPv4Address":"10.0.17.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"d335c95786698ae1410c2fc6b9768ce1c101d742e8e16490851a94180b74825c","EndpointID":"1925d1fd1c206fd23084f9965e8c5a0c8b649f180d9643b697d31dc962df8cf8","Gateway":"10.0.17.1","IPAddress":"10.0.17.10","MacAddress":"ca:2c:11:f0:7a:ae","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_10","e0d70ef10883"]},"Le_4-1_0-1":{"IPAMConfig":{"IPv4Address":"10.0.19.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"bfa5e972da8fa64b9f67c51fcee0958eb607481fa66e818557320e6684bd341f","EndpointID":"39c748ff505c04d00d37fd6ae2b0609facd4283e882b7e7ea2c9aaf1d11a0fb3","Gateway":"10.0.19.1","IPAddress":"10.0.19.40","MacAddress":"36:ff:c3:52:65:cb","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_10","e0d70ef10883"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"6812e7eb88ad84739283c8482d86cfadaf68ff2452dd8620e6b8d769fff27483","Gateway":"172.17.0.1","IPAddress":"172.17.0.22","MacAddress":"52:3f:65:fc:59:a9","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_10","e0d70ef10883"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.22/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B10-eth6    inet 10.0.19.40/24 brd 10.0.19.255 scope global B10-eth6\       valid_lft forever preferred_lft forever
+
+4: B10-eth9    inet 10.0.17.10/24 brd 10.0.17.255 scope global B10-eth9\       valid_lft forever preferred_lft forever
+
+5: B10-eth15    inet 10.0.20.30/24 brd 10.0.20.255 scope global B10-eth15\       valid_lft forever preferred_lft forever
+
+6: B10-eth5    inet 10.0.10.20/24 brd 10.0.10.255 scope global B10-eth5\       valid_lft forever preferred_lft forever
+
+=== ovs_container_11 ===
+
+{"La_0-1_0-2":{"IPAMConfig":{"IPv4Address":"10.0.12.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"51b644b7903c8483a52f8a95663f6a9d7e885658e11ecec2c4616dabce0c74bd","EndpointID":"1a475cdbe5c7a1f3b8ef934c0f368a74fc96f649d9c7bedfa23f1957a35c6a5f","Gateway":"10.0.12.1","IPAddress":"10.0.12.20","MacAddress":"8a:1b:34:e3:10:02","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_11","4d7f73d661bb"]},"La_0-2_0-3":{"IPAMConfig":{"IPv4Address":"10.0.22.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5e1ff35eefc4fa873fc8ac191b0ee776ae1de1598d56a5c508b787bbb6001986","EndpointID":"4e46796b2b645d5ace1ead411b5708589215ef58bc47d56e88f7ad28725f843a","Gateway":"10.0.22.1","IPAddress":"10.0.22.30","MacAddress":"52:a8:b0:a6:c6:e6","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_11","4d7f73d661bb"]},"Le_0-2_1-2":{"IPAMConfig":{"IPv4Address":"10.0.21.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"8db89f6b797226c0145cc840bf4211c330914510936c81a7b2ec2eeecf536ea0","EndpointID":"171d0c5fc14caeac7b107e6fce3e8ac1735eb7e13d245a7c81a5ddd032775bdb","Gateway":"10.0.21.1","IPAddress":"10.0.21.40","MacAddress":"7a:c1:42:bc:bf:32","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_11","4d7f73d661bb"]},"Le_4-2_0-2":{"IPAMConfig":{"IPv4Address":"10.0.29.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5c3cb59b7c22c56019de06475888a925db62d3c1a958404d4ba5dbe4f25dfc6e","EndpointID":"f2f79066246b07edea8a0e08f2f052422b25136a6ad1511d17de86ad3cf76539","Gateway":"10.0.29.1","IPAddress":"10.0.29.10","MacAddress":"2e:41:c9:8f:2d:e9","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_11","4d7f73d661bb"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"143b4c3a0548df3b8a45f7cc6a4da84f3e7b2666d1db4dcee2b11ad831c450e5","Gateway":"172.17.0.1","IPAddress":"172.17.0.20","MacAddress":"02:c3:b6:8b:79:d5","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_11","4d7f73d661bb"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.20/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B11-eth12    inet 10.0.21.40/24 brd 10.0.21.255 scope global B11-eth12\       valid_lft forever preferred_lft forever
+
+4: B11-eth15    inet 10.0.29.10/24 brd 10.0.29.255 scope global B11-eth15\       valid_lft forever preferred_lft forever
+
+5: B11-eth6    inet 10.0.12.20/24 brd 10.0.12.255 scope global B11-eth6\       valid_lft forever preferred_lft forever
+
+6: B11-eth16    inet 10.0.22.30/24 brd 10.0.22.255 scope global B11-eth16\       valid_lft forever preferred_lft forever
+
+=== ovs_container_12 ===
+
+{"La_1-1_1-2":{"IPAMConfig":{"IPv4Address":"10.0.14.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"a05dbf6617644988fcaae46d7492afe29c6189e4a1bafe10afc66b95e5e37f83","EndpointID":"11256b4bdc233c63e0b9059f133e58e038f6ef13ca1fbfa70620b17ce6a797da","Gateway":"10.0.14.1","IPAddress":"10.0.14.20","MacAddress":"72:d9:75:0a:ed:93","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_12","1946d9f70fbf"]},"La_1-2_1-3":{"IPAMConfig":{"IPv4Address":"10.0.24.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fad8ebffa84881afc19ad977b6718d496121611aa60a1ea885659f90871209ed","EndpointID":"b6506d1d8a6fab044acf3c7c2d775b17e0834e24a51fb254ce46ae4a114ae2b8","Gateway":"10.0.24.1","IPAddress":"10.0.24.30","MacAddress":"46:da:f5:c7:f5:08","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_12","1946d9f70fbf"]},"Le_0-2_1-2":{"IPAMConfig":{"IPv4Address":"10.0.21.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"8db89f6b797226c0145cc840bf4211c330914510936c81a7b2ec2eeecf536ea0","EndpointID":"ee8712e1130c19f3097b74cbb0415296e3e55fbca330a2c8d430d9b38ae47e58","Gateway":"10.0.21.1","IPAddress":"10.0.21.10","MacAddress":"aa:e0:41:fe:98:b2","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_12","1946d9f70fbf"]},"Le_1-2_2-2":{"IPAMConfig":{"IPv4Address":"10.0.23.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b1ae74d428664783d78ff2400c67a148a48c22a7d10ad5d831dcf3315ce8e511","EndpointID":"e1be410ca2f89d45c995d6ef90737ab72a9c94501a31373421cf86d585fcd84a","Gateway":"10.0.23.1","IPAddress":"10.0.23.40","MacAddress":"1e:d8:99:16:48:11","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_12","1946d9f70fbf"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"e79abb47beba4e2e3ae619cd95c2488fb91ac9f83f7c45a4cdd73941060a72bf","Gateway":"172.17.0.1","IPAddress":"172.17.0.6","MacAddress":"86:5d:50:5d:f8:e7","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_12","1946d9f70fbf"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.6/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B12-eth13    inet 10.0.23.40/24 brd 10.0.23.255 scope global B12-eth13\       valid_lft forever preferred_lft forever
+
+4: B12-eth11    inet 10.0.21.10/24 brd 10.0.21.255 scope global B12-eth11\       valid_lft forever preferred_lft forever
+
+5: B12-eth17    inet 10.0.24.30/24 brd 10.0.24.255 scope global B12-eth17\       valid_lft forever preferred_lft forever
+
+6: B12-eth7    inet 10.0.14.20/24 brd 10.0.14.255 scope global B12-eth7\       valid_lft forever preferred_lft forever
+
+=== ovs_container_13 ===
+
+{"La_2-1_2-2":{"IPAMConfig":{"IPv4Address":"10.0.16.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"1765af013482b7fa002c80ddea8918c617dee00735a53ce38c582d462bd67539","EndpointID":"d046a2fd2e4efd240368587b55839ac90e47fdd91129db3db2de068309f9e908","Gateway":"10.0.16.1","IPAddress":"10.0.16.20","MacAddress":"82:3f:c5:6d:fd:22","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_13","29eadbed92e6"]},"La_2-2_2-3":{"IPAMConfig":{"IPv4Address":"10.0.26.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"9159429330b784b435ef1436a6aece40861c3fc09f3800fd8404baab6064fab2","EndpointID":"7304cbbbf8a56ccec5bbf6357c3f3ff0cdd96cfa9aa709554f6c7ff7a628d794","Gateway":"10.0.26.1","IPAddress":"10.0.26.30","MacAddress":"86:c2:4d:5c:ad:44","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_13","29eadbed92e6"]},"Le_1-2_2-2":{"IPAMConfig":{"IPv4Address":"10.0.23.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b1ae74d428664783d78ff2400c67a148a48c22a7d10ad5d831dcf3315ce8e511","EndpointID":"8e00bc9c85e8bf4e797c574161dce1cd0cd55ff0fd174169b342d0e1cac552c1","Gateway":"10.0.23.1","IPAddress":"10.0.23.10","MacAddress":"46:fd:31:69:14:6b","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_13","29eadbed92e6"]},"Le_2-2_3-2":{"IPAMConfig":{"IPv4Address":"10.0.25.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3088f49f7e2a295b9a90a088b365338d947178fe8119ac5f1f6398aa291b4fdd","EndpointID":"d31ebf369debc4a75719c07d5bf4158d19d90b203398b95730b4077c6ad1e4f7","Gateway":"10.0.25.1","IPAddress":"10.0.25.40","MacAddress":"9e:df:4b:8f:d7:94","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_13","29eadbed92e6"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"866f0b8d0d27982cc9666ec063d6531b212b43d28cd05cf75f59a1497ff56962","Gateway":"172.17.0.1","IPAddress":"172.17.0.18","MacAddress":"66:be:d3:38:48:00","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_13","29eadbed92e6"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.18/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B13-eth14    inet 10.0.25.40/24 brd 10.0.25.255 scope global B13-eth14\       valid_lft forever preferred_lft forever
+
+4: B13-eth12    inet 10.0.23.10/24 brd 10.0.23.255 scope global B13-eth12\       valid_lft forever preferred_lft forever
+
+5: B13-eth18    inet 10.0.26.30/24 brd 10.0.26.255 scope global B13-eth18\       valid_lft forever preferred_lft forever
+
+6: B13-eth8    inet 10.0.16.20/24 brd 10.0.16.255 scope global B13-eth8\       valid_lft forever preferred_lft forever
+
+=== ovs_container_14 ===
+
+{"La_3-1_3-2":{"IPAMConfig":{"IPv4Address":"10.0.18.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"84ad97d043cf2817442943340833a486a9c89e92a5f6ccd87c73ddb07dd42d5b","EndpointID":"084c32aaefb2221b544096f24f0dcec0ded990dc2a9cf6fdedee0d0b7a640c70","Gateway":"10.0.18.1","IPAddress":"10.0.18.20","MacAddress":"8e:ed:e4:0d:a6:03","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_14","7e280372ebec"]},"La_3-2_3-3":{"IPAMConfig":{"IPv4Address":"10.0.28.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5747ef3aefe3eaf8bf63cad94c22e08b9dec5f48d8e22e7d9e5986083ccb07ea","EndpointID":"a5a2102386831223f3d489c6a95a8b327eae80cb3fa6131a46c9b05109d66d85","Gateway":"10.0.28.1","IPAddress":"10.0.28.30","MacAddress":"0e:6b:dd:6f:10:4f","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_14","7e280372ebec"]},"Le_2-2_3-2":{"IPAMConfig":{"IPv4Address":"10.0.25.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"3088f49f7e2a295b9a90a088b365338d947178fe8119ac5f1f6398aa291b4fdd","EndpointID":"7a2cd24abf4e34bb81318b4853c256de83d036bc3b89f611b4b0fad746283870","Gateway":"10.0.25.1","IPAddress":"10.0.25.10","MacAddress":"ee:dc:e1:68:76:83","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_14","7e280372ebec"]},"Le_3-2_4-2":{"IPAMConfig":{"IPv4Address":"10.0.27.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"ab90a9bdd5532cfba6a2da7ff6977e5742789f682c5e7f6c64e897913a1e4ad6","EndpointID":"af82815aa043ada30966f9e78048a8dc13f98042042387527d171739d935ed96","Gateway":"10.0.27.1","IPAddress":"10.0.27.40","MacAddress":"f6:12:80:a3:4e:ac","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_14","7e280372ebec"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"ff5d66ef67fe1e5dac013f2eb43a4fd79b2bf810830b8ae04d34ff127c8568a2","Gateway":"172.17.0.1","IPAddress":"172.17.0.17","MacAddress":"4e:52:6e:90:6d:1c","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_14","7e280372ebec"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.17/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B14-eth15    inet 10.0.27.40/24 brd 10.0.27.255 scope global B14-eth15\       valid_lft forever preferred_lft forever
+
+4: B14-eth13    inet 10.0.25.10/24 brd 10.0.25.255 scope global B14-eth13\       valid_lft forever preferred_lft forever
+
+5: B14-eth19    inet 10.0.28.30/24 brd 10.0.28.255 scope global B14-eth19\       valid_lft forever preferred_lft forever
+
+6: B14-eth9    inet 10.0.18.20/24 brd 10.0.18.255 scope global B14-eth9\       valid_lft forever preferred_lft forever
+
+=== ovs_container_15 ===
+
+{"La_4-1_4-2":{"IPAMConfig":{"IPv4Address":"10.0.20.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"0d4a90a46aa91f0f6c2275ce0e7ff53978a267f16edc88f2e30ce5329c0e5641","EndpointID":"98fc4b0531f2a104041947a1566b0c02c5c9a52b2246cae010dbc9eb057fbd24","Gateway":"10.0.20.1","IPAddress":"10.0.20.20","MacAddress":"5a:55:69:7e:99:de","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_15","1556a97dba52"]},"La_4-2_4-3":{"IPAMConfig":{"IPv4Address":"10.0.30.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"60597d5fc49df9bd4f484233bb7482ee4f903b339c2fc48816e2b91377de42bb","EndpointID":"b395b94f4a78837e1177b45237c308930a07ec3070cb783e742c4b3dfa9e501c","Gateway":"10.0.30.1","IPAddress":"10.0.30.30","MacAddress":"26:04:2f:80:2c:d0","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_15","1556a97dba52"]},"Le_3-2_4-2":{"IPAMConfig":{"IPv4Address":"10.0.27.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"ab90a9bdd5532cfba6a2da7ff6977e5742789f682c5e7f6c64e897913a1e4ad6","EndpointID":"692728b1a5955af742d68004f9269987d157d9fc8504908ffa395cdb8f69306c","Gateway":"10.0.27.1","IPAddress":"10.0.27.10","MacAddress":"46:59:ac:95:2a:77","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_15","1556a97dba52"]},"Le_4-2_0-2":{"IPAMConfig":{"IPv4Address":"10.0.29.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5c3cb59b7c22c56019de06475888a925db62d3c1a958404d4ba5dbe4f25dfc6e","EndpointID":"679c69cf668f3b56c86bcb5f2e54f238d77821af90249c71fb55ca748307e776","Gateway":"10.0.29.1","IPAddress":"10.0.29.40","MacAddress":"e2:25:3e:ea:e2:44","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_15","1556a97dba52"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"1baf030e50b6571831917f843e7491eebc05e09b6be2e601da1e58678f7c110b","Gateway":"172.17.0.1","IPAddress":"172.17.0.14","MacAddress":"fa:d5:9b:7c:0f:14","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_15","1556a97dba52"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.14/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B15-eth11    inet 10.0.29.40/24 brd 10.0.29.255 scope global B15-eth11\       valid_lft forever preferred_lft forever
+
+4: B15-eth14    inet 10.0.27.10/24 brd 10.0.27.255 scope global B15-eth14\       valid_lft forever preferred_lft forever
+
+5: B15-eth20    inet 10.0.30.30/24 brd 10.0.30.255 scope global B15-eth20\       valid_lft forever preferred_lft forever
+
+6: B15-eth10    inet 10.0.20.20/24 brd 10.0.20.255 scope global B15-eth10\       valid_lft forever preferred_lft forever
+
+=== ovs_container_16 ===
+
+{"La_0-2_0-3":{"IPAMConfig":{"IPv4Address":"10.0.22.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5e1ff35eefc4fa873fc8ac191b0ee776ae1de1598d56a5c508b787bbb6001986","EndpointID":"e8dd13de6ce2784773d780f6d86ae12dc6efc22f4d8a96ae1ac440165df497a9","Gateway":"10.0.22.1","IPAddress":"10.0.22.20","MacAddress":"de:0c:ec:e0:02:dd","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_16","e2ad2d2f716f"]},"La_0-3_0-4":{"IPAMConfig":{"IPv4Address":"10.0.32.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"ea8d94eb7e0a05f5e84b6421028b43096950fc5d6e28f41a5ca2fd4fd276e527","EndpointID":"4bdd898a1b40e80b12b178538449f79158035e94887957185458331499302bd3","Gateway":"10.0.32.1","IPAddress":"10.0.32.30","MacAddress":"52:35:cb:7a:48:10","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_16","e2ad2d2f716f"]},"Le_0-3_1-3":{"IPAMConfig":{"IPv4Address":"10.0.31.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"2455a2ce4083a413d3e7c9606433bcdd081c56a3d8c9a0cb7ab2f95685d88c17","EndpointID":"6b4375d64952f143908fd7f71b35805231a5f7e29944741e8964a97a322d41d2","Gateway":"10.0.31.1","IPAddress":"10.0.31.40","MacAddress":"d6:cc:d5:fd:fd:15","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_16","e2ad2d2f716f"]},"Le_4-3_0-3":{"IPAMConfig":{"IPv4Address":"10.0.39.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"92e0137b6f6b929e592f963c56399ab9689ebb451d36b6c371f96cec64ff10be","EndpointID":"e866b46526dbde36ea4d211663d95006ddfbcd007de0d82554a974a818bc0cc0","Gateway":"10.0.39.1","IPAddress":"10.0.39.10","MacAddress":"b2:8a:38:d2:69:fb","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_16","e2ad2d2f716f"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"03f0aa0f72588601d07673a5f77ee59c703bbccaf27c6b3a3c4467db250de2c3","Gateway":"172.17.0.1","IPAddress":"172.17.0.11","MacAddress":"f6:5a:4c:11:78:4a","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_16","e2ad2d2f716f"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.11/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B16-eth17    inet 10.0.31.40/24 brd 10.0.31.255 scope global B16-eth17\       valid_lft forever preferred_lft forever
+
+4: B16-eth20    inet 10.0.39.10/24 brd 10.0.39.255 scope global B16-eth20\       valid_lft forever preferred_lft forever
+
+5: B16-eth21    inet 10.0.32.30/24 brd 10.0.32.255 scope global B16-eth21\       valid_lft forever preferred_lft forever
+
+6: B16-eth11    inet 10.0.22.20/24 brd 10.0.22.255 scope global B16-eth11\       valid_lft forever preferred_lft forever
+
+=== ovs_container_17 ===
+
+{"La_1-2_1-3":{"IPAMConfig":{"IPv4Address":"10.0.24.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"fad8ebffa84881afc19ad977b6718d496121611aa60a1ea885659f90871209ed","EndpointID":"f35b00f14618aa2cd48cb413c933547311ed74fa02ce42f45fb0f0919b478c79","Gateway":"10.0.24.1","IPAddress":"10.0.24.20","MacAddress":"2e:8a:68:42:10:4f","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_17","0fa7d201d0af"]},"La_1-3_1-4":{"IPAMConfig":{"IPv4Address":"10.0.34.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"89d1c999ed34cb43621af45161556fc93b8faa1ed902a57a74835fa1dac7ffdb","EndpointID":"a1023415dcf20df6fe8afe2b89b0fc0180bb02d6837e48714dbf9c36b362f7c3","Gateway":"10.0.34.1","IPAddress":"10.0.34.30","MacAddress":"9a:c1:75:1b:9b:dd","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_17","0fa7d201d0af"]},"Le_0-3_1-3":{"IPAMConfig":{"IPv4Address":"10.0.31.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"2455a2ce4083a413d3e7c9606433bcdd081c56a3d8c9a0cb7ab2f95685d88c17","EndpointID":"737c962f46f274146ca414ab4ec47a7514c9004ce8900b29e28b259733e1303a","Gateway":"10.0.31.1","IPAddress":"10.0.31.10","MacAddress":"5e:c1:99:13:65:fe","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_17","0fa7d201d0af"]},"Le_1-3_2-3":{"IPAMConfig":{"IPv4Address":"10.0.33.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"12d7d97ef4d409aeafe4fa827da0cbd23818da2d9d438941dc084a477554e17b","EndpointID":"a91e3902b6aeb1268e320762f6f08e7fc28de7cfb8942494daed8c1f860e7ebc","Gateway":"10.0.33.1","IPAddress":"10.0.33.40","MacAddress":"7e:7d:cd:f3:96:87","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_17","0fa7d201d0af"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"35c8579ea44b37ea7537bcd797afeee0e75d83afda860d6a7e51c66444072db9","Gateway":"172.17.0.1","IPAddress":"172.17.0.13","MacAddress":"76:97:a6:f5:ba:70","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_17","0fa7d201d0af"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.13/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B17-eth18    inet 10.0.33.40/24 brd 10.0.33.255 scope global B17-eth18\       valid_lft forever preferred_lft forever
+
+4: B17-eth16    inet 10.0.31.10/24 brd 10.0.31.255 scope global B17-eth16\       valid_lft forever preferred_lft forever
+
+5: B17-eth12    inet 10.0.24.20/24 brd 10.0.24.255 scope global B17-eth12\       valid_lft forever preferred_lft forever
+
+6: B17-eth22    inet 10.0.34.30/24 brd 10.0.34.255 scope global B17-eth22\       valid_lft forever preferred_lft forever
+
+=== ovs_container_18 ===
+
+{"La_2-2_2-3":{"IPAMConfig":{"IPv4Address":"10.0.26.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"9159429330b784b435ef1436a6aece40861c3fc09f3800fd8404baab6064fab2","EndpointID":"91dd8f8d3f631b7ec3fa42cce1c40f164a3051c73c87b6bda79dcdbf26de6a7b","Gateway":"10.0.26.1","IPAddress":"10.0.26.20","MacAddress":"1a:58:6f:56:59:be","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_18","3e647034156e"]},"La_2-3_2-4":{"IPAMConfig":{"IPv4Address":"10.0.36.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b839833fad614d2771e0953531dd712318590602b2abfe64ebc7f7242e682ff7","EndpointID":"efc147e5152121b8bbe0c0ec1d5641b1406444305e298c7d516879d3150cd6c4","Gateway":"10.0.36.1","IPAddress":"10.0.36.30","MacAddress":"76:4b:6d:e7:7c:c2","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_18","3e647034156e"]},"Le_1-3_2-3":{"IPAMConfig":{"IPv4Address":"10.0.33.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"12d7d97ef4d409aeafe4fa827da0cbd23818da2d9d438941dc084a477554e17b","EndpointID":"ac8a6adc9772f4978f0f34269012291a4215aeb2c3c5d796b83d471052721283","Gateway":"10.0.33.1","IPAddress":"10.0.33.10","MacAddress":"c6:3a:0f:1b:32:e1","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_18","3e647034156e"]},"Le_2-3_3-3":{"IPAMConfig":{"IPv4Address":"10.0.35.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"4614ba005c65ffde731e650f895220bf6f0da1a4be27aabfe705ba274c53f2ca","EndpointID":"3de781c0684a3b025ef80f311570afc8238674734aa033e226f274f51fd60426","Gateway":"10.0.35.1","IPAddress":"10.0.35.40","MacAddress":"0e:1e:09:52:1b:65","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_18","3e647034156e"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"3df9ea7aebb17bfa10c56d4586a4ac8c7fa3e29c3b58b4c4f0abde26cf7b5c08","Gateway":"172.17.0.1","IPAddress":"172.17.0.15","MacAddress":"06:1d:97:14:d4:a2","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_18","3e647034156e"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.15/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B18-eth19    inet 10.0.35.40/24 brd 10.0.35.255 scope global B18-eth19\       valid_lft forever preferred_lft forever
+
+4: B18-eth17    inet 10.0.33.10/24 brd 10.0.33.255 scope global B18-eth17\       valid_lft forever preferred_lft forever
+
+5: B18-eth23    inet 10.0.36.30/24 brd 10.0.36.255 scope global B18-eth23\       valid_lft forever preferred_lft forever
+
+6: B18-eth13    inet 10.0.26.20/24 brd 10.0.26.255 scope global B18-eth13\       valid_lft forever preferred_lft forever
+
+=== ovs_container_19 ===
+
+{"La_3-2_3-3":{"IPAMConfig":{"IPv4Address":"10.0.28.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"5747ef3aefe3eaf8bf63cad94c22e08b9dec5f48d8e22e7d9e5986083ccb07ea","EndpointID":"f278b6d145234d46995f88c32e2e28f4ef4fb1d5d124faf147646b8a430b516b","Gateway":"10.0.28.1","IPAddress":"10.0.28.20","MacAddress":"e6:1f:c0:16:83:da","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_19","996af474bf57"]},"La_3-3_3-4":{"IPAMConfig":{"IPv4Address":"10.0.38.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b6781cf87ddde3d8f672b3236397b5f7730468a5d46dc1894d9493a48d82a3c2","EndpointID":"77ee8224aad3e71e90fae6461cf6e45260014fb4bae01ce562ebb9f163dde28c","Gateway":"10.0.38.1","IPAddress":"10.0.38.30","MacAddress":"1e:5c:dd:00:f3:ef","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_19","996af474bf57"]},"Le_2-3_3-3":{"IPAMConfig":{"IPv4Address":"10.0.35.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"4614ba005c65ffde731e650f895220bf6f0da1a4be27aabfe705ba274c53f2ca","EndpointID":"7b757b220a711846957b1ec64e1d907326894a0709987c9ab091c66e6100e4c5","Gateway":"10.0.35.1","IPAddress":"10.0.35.10","MacAddress":"a6:7b:03:27:50:77","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_19","996af474bf57"]},"Le_3-3_4-3":{"IPAMConfig":{"IPv4Address":"10.0.37.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"48b36009c8ce453668dd1359961e46d6153c95eaa17b73585808b43255270e6f","EndpointID":"1145ac310c6a0c0d321eacef8d2aa119e41a34fadeb5f3d51ee05ed58302c833","Gateway":"10.0.37.1","IPAddress":"10.0.37.40","MacAddress":"a2:cd:91:95:e8:c9","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_19","996af474bf57"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"d9c0de22f683da516fff1105a521a8dfdae957f0b0f1e2d675b2f4644ccd56dd","Gateway":"172.17.0.1","IPAddress":"172.17.0.12","MacAddress":"6e:4b:dc:da:f4:7c","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_19","996af474bf57"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.12/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B19-eth20    inet 10.0.37.40/24 brd 10.0.37.255 scope global B19-eth20\       valid_lft forever preferred_lft forever
+
+4: B19-eth18    inet 10.0.35.10/24 brd 10.0.35.255 scope global B19-eth18\       valid_lft forever preferred_lft forever
+
+5: B19-eth24    inet 10.0.38.30/24 brd 10.0.38.255 scope global B19-eth24\       valid_lft forever preferred_lft forever
+
+6: B19-eth14    inet 10.0.28.20/24 brd 10.0.28.255 scope global B19-eth14\       valid_lft forever preferred_lft forever
+
+=== ovs_container_20 ===
+
+{"La_4-2_4-3":{"IPAMConfig":{"IPv4Address":"10.0.30.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"60597d5fc49df9bd4f484233bb7482ee4f903b339c2fc48816e2b91377de42bb","EndpointID":"244b23003b60af0a0baa7f98830521579cb6f6f1299a6e8ea3af7e602bcb2019","Gateway":"10.0.30.1","IPAddress":"10.0.30.20","MacAddress":"e2:3c:83:c5:f9:ba","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_20","06a2a1451560"]},"La_4-3_4-4":{"IPAMConfig":{"IPv4Address":"10.0.40.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e7850debf356e3fe4e6728db1893336d6d0e23bc4f6533c5fc5a25aed4c7ee33","EndpointID":"5e081b50fbb8c52ddc2affc76983d15258c23c0941b79c94e226fbc1dd573ce9","Gateway":"10.0.40.1","IPAddress":"10.0.40.30","MacAddress":"96:7b:2b:05:b0:1a","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_20","06a2a1451560"]},"Le_3-3_4-3":{"IPAMConfig":{"IPv4Address":"10.0.37.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"48b36009c8ce453668dd1359961e46d6153c95eaa17b73585808b43255270e6f","EndpointID":"0cb9800d918a6381a1301fbab84ece644e7d6c618d427055f7494a119f5e64df","Gateway":"10.0.37.1","IPAddress":"10.0.37.10","MacAddress":"be:c7:80:c5:68:93","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_20","06a2a1451560"]},"Le_4-3_0-3":{"IPAMConfig":{"IPv4Address":"10.0.39.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"92e0137b6f6b929e592f963c56399ab9689ebb451d36b6c371f96cec64ff10be","EndpointID":"93c90c84ff31d63f77f6fb06435029da687794acb30edef787c7ea29d1ad6630","Gateway":"10.0.39.1","IPAddress":"10.0.39.40","MacAddress":"c6:cf:e5:d3:22:45","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_20","06a2a1451560"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"e0030531f7c0612b4fb95bf9e3aaa5d62106d8b5a747a81d3e10a49dc32507d6","Gateway":"172.17.0.1","IPAddress":"172.17.0.10","MacAddress":"1a:76:11:4e:69:9d","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_20","06a2a1451560"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.10/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B20-eth16    inet 10.0.39.40/24 brd 10.0.39.255 scope global B20-eth16\       valid_lft forever preferred_lft forever
+
+4: B20-eth19    inet 10.0.37.10/24 brd 10.0.37.255 scope global B20-eth19\       valid_lft forever preferred_lft forever
+
+5: B20-eth25    inet 10.0.40.30/24 brd 10.0.40.255 scope global B20-eth25\       valid_lft forever preferred_lft forever
+
+6: B20-eth15    inet 10.0.30.20/24 brd 10.0.30.255 scope global B20-eth15\       valid_lft forever preferred_lft forever
+
+=== ovs_container_21 ===
+
+{"La_0-3_0-4":{"IPAMConfig":{"IPv4Address":"10.0.32.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"ea8d94eb7e0a05f5e84b6421028b43096950fc5d6e28f41a5ca2fd4fd276e527","EndpointID":"829d673a3ed4b74c43ba392f9fc031e5fe546530e96f2d1137612e950d9c42fb","Gateway":"10.0.32.1","IPAddress":"10.0.32.20","MacAddress":"9e:12:60:ad:75:e6","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_21","9288331d6008"]},"La_0-4_0-0":{"IPAMConfig":{"IPv4Address":"10.0.42.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"1e23721d9f8bf289ab33cc96b88518d0d951403fe7055a16639841b81dc4c450","EndpointID":"d01b70dd6f556253d1a218b9febd97c31791668a155903e9965cb1ffbf53d92f","Gateway":"10.0.42.1","IPAddress":"10.0.42.30","MacAddress":"c6:f4:2d:b5:e6:72","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_21","9288331d6008"]},"Le_0-4_1-4":{"IPAMConfig":{"IPv4Address":"10.0.41.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"d388a705b641f6696153232c47efa53318afd4dbf41316f10b353557690de2e1","EndpointID":"7efd05a72a9d095632b6b12cc5d6cf951abec0e0cdd461175316ed15046651bf","Gateway":"10.0.41.1","IPAddress":"10.0.41.40","MacAddress":"ca:fa:6d:0d:7b:c2","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_21","9288331d6008"]},"Le_4-4_0-4":{"IPAMConfig":{"IPv4Address":"10.0.49.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"06305a5b7a88f717234f5adf255880b8f6dad8d125a3709456546be746a62efa","EndpointID":"fd1d50db35d3a8fc137360c80a3db1912439399ee8e6fdeedb286e7473ca774d","Gateway":"10.0.49.1","IPAddress":"10.0.49.10","MacAddress":"aa:60:93:fc:d2:e4","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_21","9288331d6008"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"015b68ab8340815ba65b255fcc6a110662c50baca8fa984780ee9f0b4fcf0a39","Gateway":"172.17.0.1","IPAddress":"172.17.0.9","MacAddress":"1e:ea:00:35:19:e0","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_21","9288331d6008"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.9/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B21-eth22    inet 10.0.41.40/24 brd 10.0.41.255 scope global B21-eth22\       valid_lft forever preferred_lft forever
+
+4: B21-eth25    inet 10.0.49.10/24 brd 10.0.49.255 scope global B21-eth25\       valid_lft forever preferred_lft forever
+
+5: B21-eth1    inet 10.0.42.30/24 brd 10.0.42.255 scope global B21-eth1\       valid_lft forever preferred_lft forever
+
+6: B21-eth16    inet 10.0.32.20/24 brd 10.0.32.255 scope global B21-eth16\       valid_lft forever preferred_lft forever
+
+=== ovs_container_22 ===
+
+{"La_1-3_1-4":{"IPAMConfig":{"IPv4Address":"10.0.34.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"89d1c999ed34cb43621af45161556fc93b8faa1ed902a57a74835fa1dac7ffdb","EndpointID":"8a8e9002b09b5c92801494aeba4f5025f3addb9ef9edbe398f3085c76d546acf","Gateway":"10.0.34.1","IPAddress":"10.0.34.20","MacAddress":"92:8a:5a:61:a6:9d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_22","541b40cb3679"]},"La_1-4_1-0":{"IPAMConfig":{"IPv4Address":"10.0.44.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6f6ab17e2e26bef4ff5c35cbdbaa8b83f0aa7cacd57b931b17156e99a72df5d5","EndpointID":"fca8f066712a8472607068263600dff91b348426e1da8c20f29ebda8a46ec387","Gateway":"10.0.44.1","IPAddress":"10.0.44.30","MacAddress":"52:68:04:82:b5:c8","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_22","541b40cb3679"]},"Le_0-4_1-4":{"IPAMConfig":{"IPv4Address":"10.0.41.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"d388a705b641f6696153232c47efa53318afd4dbf41316f10b353557690de2e1","EndpointID":"0d5a1021f049063c50f71eb8405c3231ed673d984af0e86fac0e49a283c13353","Gateway":"10.0.41.1","IPAddress":"10.0.41.10","MacAddress":"0a:00:df:ad:e0:b5","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_22","541b40cb3679"]},"Le_1-4_2-4":{"IPAMConfig":{"IPv4Address":"10.0.43.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"cb5fd5117d54201f6ef08b1a222718d9aea3403f859e2b6af8d3c5bbdc8901fe","EndpointID":"efa9705528ecf06ac482937c3d5487a3fea89ad670f3a559423469946b235beb","Gateway":"10.0.43.1","IPAddress":"10.0.43.40","MacAddress":"2a:dc:75:69:50:59","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_22","541b40cb3679"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"b998e69c6c4a120dfcfa7541828fb738fcb4239d2f69b09795f9d815fd13c49f","Gateway":"172.17.0.1","IPAddress":"172.17.0.8","MacAddress":"fe:18:0e:0e:c0:26","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_22","541b40cb3679"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.8/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B22-eth23    inet 10.0.43.40/24 brd 10.0.43.255 scope global B22-eth23\       valid_lft forever preferred_lft forever
+
+4: B22-eth21    inet 10.0.41.10/24 brd 10.0.41.255 scope global B22-eth21\       valid_lft forever preferred_lft forever
+
+5: B22-eth17    inet 10.0.34.20/24 brd 10.0.34.255 scope global B22-eth17\       valid_lft forever preferred_lft forever
+
+6: B22-eth2    inet 10.0.44.30/24 brd 10.0.44.255 scope global B22-eth2\       valid_lft forever preferred_lft forever
+
+=== ovs_container_23 ===
+
+{"La_2-3_2-4":{"IPAMConfig":{"IPv4Address":"10.0.36.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b839833fad614d2771e0953531dd712318590602b2abfe64ebc7f7242e682ff7","EndpointID":"4529c30573a797e968c420ff28296122dc8fe254775ae5a7e3ce3a6ad99c1366","Gateway":"10.0.36.1","IPAddress":"10.0.36.20","MacAddress":"06:9d:67:d4:0f:1d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_23","1c9148c3082b"]},"La_2-4_2-0":{"IPAMConfig":{"IPv4Address":"10.0.46.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"14de3b3525f57d8eec55a75737a2fed2489d79ca2604ccbdd3d58cb4ba76fdda","EndpointID":"13b288e2544be0841b37e1d7a8a026bdb310c117d4589ae5015299be3f84106b","Gateway":"10.0.46.1","IPAddress":"10.0.46.30","MacAddress":"2a:92:93:56:ae:bb","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_23","1c9148c3082b"]},"Le_1-4_2-4":{"IPAMConfig":{"IPv4Address":"10.0.43.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"cb5fd5117d54201f6ef08b1a222718d9aea3403f859e2b6af8d3c5bbdc8901fe","EndpointID":"b060fd7dcc132436ee02c71355158352bf1321cfb66693c9b5790a39eefce984","Gateway":"10.0.43.1","IPAddress":"10.0.43.10","MacAddress":"ce:c9:9f:88:c6:c8","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_23","1c9148c3082b"]},"Le_2-4_3-4":{"IPAMConfig":{"IPv4Address":"10.0.45.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"cfb6d8ffd3183a7d45fcae5a0db9b1e6077cab3b313e81b3fd69b052a9b4968d","EndpointID":"f65f8f08a65531ebc6f7f2c13f116a162ee2ba17e7653a6a4c03fc3b20ad1a94","Gateway":"10.0.45.1","IPAddress":"10.0.45.40","MacAddress":"4a:cc:50:8b:74:31","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_23","1c9148c3082b"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"4b4e4dd60449661767820470b9f84f79bfb7973ac5be2a482f056c312ab2e658","Gateway":"172.17.0.1","IPAddress":"172.17.0.7","MacAddress":"d2:d2:d6:df:36:4d","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_23","1c9148c3082b"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.7/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B23-eth24    inet 10.0.45.40/24 brd 10.0.45.255 scope global B23-eth24\       valid_lft forever preferred_lft forever
+
+4: B23-eth22    inet 10.0.43.10/24 brd 10.0.43.255 scope global B23-eth22\       valid_lft forever preferred_lft forever
+
+5: B23-eth3    inet 10.0.46.30/24 brd 10.0.46.255 scope global B23-eth3\       valid_lft forever preferred_lft forever
+
+6: B23-eth18    inet 10.0.36.20/24 brd 10.0.36.255 scope global B23-eth18\       valid_lft forever preferred_lft forever
+
+=== ovs_container_24 ===
+
+{"La_3-3_3-4":{"IPAMConfig":{"IPv4Address":"10.0.38.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"b6781cf87ddde3d8f672b3236397b5f7730468a5d46dc1894d9493a48d82a3c2","EndpointID":"a2534836e91423978b67d547bde534da21ab8c96eb3d1aeaf020c8360bc1efb0","Gateway":"10.0.38.1","IPAddress":"10.0.38.20","MacAddress":"8a:f8:ef:4d:2a:94","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_24","ee143a3d2bcf"]},"La_3-4_3-0":{"IPAMConfig":{"IPv4Address":"10.0.48.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"efb03be8a245a952985fdb40875960c157a9b4f9c19f9ff6c239b35806488675","EndpointID":"2fcd5ac1e0e62a31032dfc887e1f74431f8c89f5775590f2288bfbb49ae6b3d3","Gateway":"10.0.48.1","IPAddress":"10.0.48.30","MacAddress":"ca:7f:a6:12:2f:92","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_24","ee143a3d2bcf"]},"Le_2-4_3-4":{"IPAMConfig":{"IPv4Address":"10.0.45.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"cfb6d8ffd3183a7d45fcae5a0db9b1e6077cab3b313e81b3fd69b052a9b4968d","EndpointID":"c0f4dede3b91b3866015f6309c8e5be86dd147a776a6b64ed5b7637f50d996fd","Gateway":"10.0.45.1","IPAddress":"10.0.45.10","MacAddress":"8e:70:dd:de:37:e9","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_24","ee143a3d2bcf"]},"Le_3-4_4-4":{"IPAMConfig":{"IPv4Address":"10.0.47.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6613e0789516d591c5bce794fcbcca39d43fbddf7cbe6cf903d244f9bb7befaa","EndpointID":"d88777d381ec2eec6c8d9e3b8063836771254301a6aaeb68ae98cf88f274560a","Gateway":"10.0.47.1","IPAddress":"10.0.47.40","MacAddress":"7e:91:b6:d2:4a:0b","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_24","ee143a3d2bcf"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"dca1d73bff252121562ef64ae1cab971b1647b8dd8bb67437e8ff57a249e1b4b","Gateway":"172.17.0.1","IPAddress":"172.17.0.5","MacAddress":"be:f4:fc:c0:d0:7b","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_24","ee143a3d2bcf"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.5/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B24-eth25    inet 10.0.47.40/24 brd 10.0.47.255 scope global B24-eth25\       valid_lft forever preferred_lft forever
+
+4: B24-eth23    inet 10.0.45.10/24 brd 10.0.45.255 scope global B24-eth23\       valid_lft forever preferred_lft forever
+
+5: B24-eth4    inet 10.0.48.30/24 brd 10.0.48.255 scope global B24-eth4\       valid_lft forever preferred_lft forever
+
+6: B24-eth19    inet 10.0.38.20/24 brd 10.0.38.255 scope global B24-eth19\       valid_lft forever preferred_lft forever
+
+=== ovs_container_25 ===
+
+{"La_4-3_4-4":{"IPAMConfig":{"IPv4Address":"10.0.40.20"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"e7850debf356e3fe4e6728db1893336d6d0e23bc4f6533c5fc5a25aed4c7ee33","EndpointID":"db41085ea90b26777f6c1a16901b95bf4fbc25eff881449ca5f78bbd94876e84","Gateway":"10.0.40.1","IPAddress":"10.0.40.20","MacAddress":"9e:65:b6:98:a1:1d","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_25","0db562f7af84"]},"La_4-4_4-0":{"IPAMConfig":{"IPv4Address":"10.0.50.30"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"88ed0cda3ed90879cd0075e243c5797717c8cebc46cf73267d81370b46fa9a74","EndpointID":"dbf45062212f88fa4ff81f4fcd2354a6d3807574ee05e525c3ab529924b3a5da","Gateway":"10.0.50.1","IPAddress":"10.0.50.30","MacAddress":"ce:b5:83:1a:cf:da","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_25","0db562f7af84"]},"Le_3-4_4-4":{"IPAMConfig":{"IPv4Address":"10.0.47.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6613e0789516d591c5bce794fcbcca39d43fbddf7cbe6cf903d244f9bb7befaa","EndpointID":"85367c5714e11204309152cecd4f4ecf4a6c37a72b3de0506a15fa9e7bf5bd55","Gateway":"10.0.47.1","IPAddress":"10.0.47.10","MacAddress":"5a:93:85:6a:ff:ca","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_25","0db562f7af84"]},"Le_4-4_0-4":{"IPAMConfig":{"IPv4Address":"10.0.49.40"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"06305a5b7a88f717234f5adf255880b8f6dad8d125a3709456546be746a62efa","EndpointID":"39d212e872b11dc56847d6cf847e55355b249548c26aa6727853f920493063b3","Gateway":"10.0.49.1","IPAddress":"10.0.49.40","MacAddress":"f6:73:11:ab:ea:94","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_25","0db562f7af84"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"9ead3c36ffa55f128614ce13781e88059dfe3c1b40a44a16d24cbb66e13b5768","Gateway":"172.17.0.1","IPAddress":"172.17.0.4","MacAddress":"9a:65:a7:f4:77:41","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_25","0db562f7af84"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.4/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B25-eth21    inet 10.0.49.40/24 brd 10.0.49.255 scope global B25-eth21\       valid_lft forever preferred_lft forever
+
+4: B25-eth24    inet 10.0.47.10/24 brd 10.0.47.255 scope global B25-eth24\       valid_lft forever preferred_lft forever
+
+5: B25-eth20    inet 10.0.40.20/24 brd 10.0.40.255 scope global B25-eth20\       valid_lft forever preferred_lft forever
+
+6: B25-eth5    inet 10.0.50.30/24 brd 10.0.50.255 scope global B25-eth5\       valid_lft forever preferred_lft forever
+
+=== ovs_container_26 ===
+
+{"GSL_6-26":{"IPAMConfig":{"IPv4Address":"9.1.6.60"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"6d034e974f68d090255814538f67d9b395a0c8acd4efdb7a91ee7f20e077b364","EndpointID":"8ccb3aa0b166cf1acbeff89cf1519dc7b9724c922e0b63f3d1244198b5bcbb65","Gateway":"9.1.6.1","IPAddress":"9.1.6.60","MacAddress":"7a:31:9c:38:e1:97","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_26","d5b2822cf60b"]},"GS_26":{"IPAMConfig":{"IPv4Address":"9.26.26.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"af921f243b7960694e3d6859373449d19a53e66d6f36fa19d0d2082f19140247","EndpointID":"e4008a05846d0bdd1f7b72f6b3045b12b7d8f229c93559edb8c36fb12b88adb0","Gateway":"9.26.26.1","IPAddress":"9.26.26.10","MacAddress":"b6:d8:05:60:36:f4","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_26","d5b2822cf60b"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"470e475d879821c8afc15cc3d7e717bebc190476c54b995b21f1194eded5bbd5","Gateway":"172.17.0.1","IPAddress":"172.17.0.3","MacAddress":"da:f4:4c:83:83:fc","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_26","d5b2822cf60b"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.3/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B26-eth6    inet 9.1.6.60/24 brd 9.1.6.255 scope global B26-eth6\       valid_lft forever preferred_lft forever
+
+4: B26-default    inet 9.26.26.10/24 brd 9.26.26.255 scope global B26-default\       valid_lft forever preferred_lft forever
+
+=== ovs_container_27 ===
+
+{"GSL_6-27":{"IPAMConfig":{"IPv4Address":"9.2.6.60"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"0549d9a1c8857e1e4545d5871901e353cd7f743366e989c6ee801ae3afa01f14","EndpointID":"17a0b36914473f3260cffd077593edcd93b9f35bdaf2b100dfd3b0eacb6a2b7f","Gateway":"9.2.6.1","IPAddress":"9.2.6.60","MacAddress":"1e:62:af:63:aa:99","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_27","84cddf627c78"]},"GS_27":{"IPAMConfig":{"IPv4Address":"9.27.27.10"},"Links":null,"Aliases":[],"DriverOpts":{},"GwPriority":0,"NetworkID":"1cf0fc9c97fd83075023ec981dc1ed99deb80aaead35d590301400cecfacd6a8","EndpointID":"05e6c3fa7b7134a45cdd356c032d6c04d099d0c78bebcacb1888b7dc45eee138","Gateway":"9.27.27.1","IPAddress":"9.27.27.10","MacAddress":"9e:39:cf:2e:b4:dc","IPPrefixLen":24,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_27","84cddf627c78"]},"bridge":{"IPAMConfig":null,"Links":null,"Aliases":null,"DriverOpts":null,"GwPriority":0,"NetworkID":"cd7716e2b68f3edc256afea9c1517a1b85c542713cb6cca954e709212905cb6c","EndpointID":"3a50e8cf06d98794c18574c21bf87d0e7dd5e4aead4c70796c459a7a3c4fc95e","Gateway":"172.17.0.1","IPAddress":"172.17.0.2","MacAddress":"3a:ca:8c:90:16:f2","IPPrefixLen":16,"IPv6Gateway":"","GlobalIPv6Address":"","GlobalIPv6PrefixLen":0,"DNSNames":["ovs_container_27","84cddf627c78"]}}
+
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+
+2: eth0    inet 172.17.0.2/16 brd 172.17.255.255 scope global eth0\       valid_lft forever preferred_lft forever
+
+3: B27-eth6    inet 9.2.6.60/24 brd 9.2.6.255 scope global B27-eth6\       valid_lft forever preferred_lft forever
+
+4: B27-default    inet 9.27.27.10/24 brd 9.27.27.255 scope global B27-default\       valid_lft forever preferred_lft forever
+
+__STN_INTERFACE_AUDIT_DONE
+
+Link initialization done.
+Copy bird configuration file to each container and run routing process.
+Initializing routing ...
+Routing initialized!
+Bird routing in all containers are running.
+node_distance (km): 2826.907718272495
+neighbors_index: [2, 5, 6, 21]
+GSes are: []
+LLA: 53.067458,52.405742,476.439447
+
+IP: ['10.0.4.20', '10.0.14.30', '10.0.11.10', '10.0.13.40']
+Emulation in No.2 second.
+Emulation in No.3 second.
+Emulation in No.4 second.
+iperf server success
+Emulation in No.5 second.
+Randomly setting damaged links...
+
+Damage done.
+
+Emulation in No.6 second.
+Emulation in No.7 second.
+Emulation in No.8 second.
+Emulation in No.9 second.
+iperf client success
+Emulation in No.10 second.
+Delay updating done.
+
+Recovering damaged links...
+
+Link recover done.
+
+Emulation in No.11 second.
+Emulation in No.12 second.
+Emulation in No.13 second.
+Emulation in No.14 second.
+Emulation in No.15 second.
+Emulation in No.16 second.
+Emulation in No.17 second.
+Emulation in No.18 second.
+Emulation in No.19 second.
+Emulation in No.20 second.
+Delay updating done.
+
+docker exec -d b81554f3963c ip route add 9.27.27.0/24 dev B1-eth2 via 10.0.1.10
+
+Emulation in No.21 second.
+Emulation in No.22 second.
+Emulation in No.23 second.
+Emulation in No.24 second.
+Emulation in No.25 second.
+Emulation in No.26 second.
+Emulation in No.27 second.
+Emulation in No.28 second.
+Emulation in No.29 second.
+Emulation in No.30 second.
+Delay updating done.
+
+Emulation in No.31 second.
+Emulation in No.32 second.
+Emulation in No.33 second.
+Emulation in No.34 second.
+Emulation in No.35 second.
+Emulation in No.36 second.
+Emulation in No.37 second.
+Emulation in No.38 second.
+Emulation in No.39 second.
+Emulation in No.40 second.
+Delay updating done.
+
+Emulation in No.41 second.
+Emulation in No.42 second.
+Emulation in No.43 second.
+Emulation in No.44 second.
+Emulation in No.45 second.
+Emulation in No.46 second.
+Emulation in No.47 second.
+Emulation in No.48 second.
+Emulation in No.49 second.
+Emulation in No.50 second.
+Delay updating done.
+
+Emulation in No.51 second.
+Emulation in No.52 second.
+Emulation in No.53 second.
+Emulation in No.54 second.
+Emulation in No.55 second.
+Emulation in No.56 second.
+Emulation in No.57 second.
+Emulation in No.58 second.
+Emulation in No.59 second.
+Emulation in No.60 second.
+Delay updating done.
+
+Emulation in No.61 second.
+Emulation in No.62 second.
+Emulation in No.63 second.
+Emulation in No.64 second.
+Emulation in No.65 second.
+Emulation in No.66 second.
+Emulation in No.67 second.
+Emulation in No.68 second.
+Emulation in No.69 second.
+Emulation in No.70 second.
+Delay updating done.
+
+Emulation in No.71 second.
+Emulation in No.72 second.
+Emulation in No.73 second.
+Emulation in No.74 second.
+Emulation in No.75 second.
+Emulation in No.76 second.
+Emulation in No.77 second.
+Emulation in No.78 second.
+Emulation in No.79 second.
+Emulation in No.80 second.
+Delay updating done.
+
+Emulation in No.81 second.
+Emulation in No.82 second.
+Emulation in No.83 second.
+Emulation in No.84 second.
+Emulation in No.85 second.
+Emulation in No.86 second.
+Emulation in No.87 second.
+Emulation in No.88 second.
+Emulation in No.89 second.
+Emulation in No.90 second.
+Delay updating done.
+
+Emulation in No.91 second.
+Emulation in No.92 second.
+Emulation in No.93 second.
+Emulation in No.94 second.
+Emulation in No.95 second.
+Emulation in No.96 second.
+Emulation in No.97 second.
+Emulation in No.98 second.
+Emulation in No.99 second.
+A change in time 99:
+add link 16 27
+[Create GSL:]docker network create GSL_16-27 --subnet 9.2.16.0/24
+[Add current node:]docker network connect GSL_16-27 e2ad2d2f716f --ip 10.2.16.50
+[Add right node:]docker network connect GSL_16-27 84cddf627c78 --ip 10.2.16.60
+del link 6-27
+
+Deleting all native bridges and containers...

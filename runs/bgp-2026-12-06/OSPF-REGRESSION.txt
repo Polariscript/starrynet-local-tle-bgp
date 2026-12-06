@@ -1,0 +1,27 @@
+OSPF regression receipt after adding BGP
+Date: 2026-12-06 (Asia/Shanghai)
+
+BASELINE
+runs/bgp-2026-12-06/ospf-baseline-conf/ (27 B<i>.conf, copied from the
+pre-change TLE run).
+Pre-change position/delay/Topo reference: runs/celestrak-2026-12-06/tle-run/.
+
+AFTER CHANGE
+Run directory: runs/bgp-2026-12-06/ospf-regression-run/
+Command: .venv/Scripts/python.exe -u example.py --tle data/starlink-celestrak-2026-12-06.tle --tle-start-utc 2026-12-06T05:16:44Z
+Exit code: 0 (runs/bgp-2026-12-06/ospf-regression-run/exit-code.txt)
+
+CONFIG COMPARISON
+- 27/27 B<i>.conf SHA-256 equal to baseline.
+- position/0..99.txt: 0 differences.
+- delay/1..100.txt: 0 differences.
+- Topo_leo_change.txt: identical.
+- BIRD on ovs_container_26: ospf1 ... Running; generated files still contain
+  "protocol ospf", no BGP block.
+
+NETWORK RESULT
+- 46/46 Ping files had replies; 45/46 zero-loss.
+- The only non-zero result is ping-13-14_3.txt: 4 transmitted, 3 received,
+  25% loss. The configured ISL loss is 1%, so this is consistent with random
+  netem loss at startup, not a changed route path.
+- iPerf3 13->14 succeeded; run reached F099 handover and cleanup.

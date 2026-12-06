@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StarryNet · 星座拓扑回放</title>
+<style>
+:root{color-scheme:dark;--bg:#0b111b;--panel:#101a28;--line:#25354a;--muted:#9cafc6;--text:#edf4ff;--sky:#65d6ff;--green:#68e5ba;--amber:#f6c17e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1430px;margin:0 auto;padding:30px clamp(16px,4vw,56px) 36px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:20px}
+.kicker{color:var(--sky);font:700 13px ui-monospace,Consolas,monospace;letter-spacing:.15em;margin:0 0 8px}
+h1{font-size:clamp(28px,4.2vw,46px);margin:0;line-height:1.16;letter-spacing:-.04em}
+h2{font-size:17px;margin:0;font-weight:650}p{margin:0}.sub{color:var(--muted);margin-top:8px}
+.badge{border:1px solid #775c3f;color:var(--amber);background:#2c221e;border-radius:7px;padding:8px 12px;white-space:nowrap;font-size:14px}
+.badge.verified{color:var(--green);background:#112b29;border-color:#2b6458}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+.card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.card{padding:11px 15px}.card span{display:block;color:var(--muted);font-size:14px}.card strong{font:600 28px ui-monospace,Consolas,monospace}
+.grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(295px,1fr);gap:14px;align-items:start}
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:7px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.legend{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}.legend input{accent-color:var(--sky)}
+canvas{width:100%;height:clamp(330px,48vh,510px);display:block;background:#0a1524;touch-action:manipulation}
+.legend span[data-dot]::before{content:"";background:var(--green);display:inline-block;width:8px;height:8px;margin-right:6px;border-radius:2px}
+.clock{font:600 14px ui-monospace,Consolas,monospace;color:var(--sky)}
+.controls{padding:13px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+button,select{font:inherit;color:var(--text);background:#17273a;border:1px solid #3b5874;border-radius:6px;padding:5px 10px}
+button:hover,select:hover{background:#22394f}button{cursor:pointer}input[type=range]{width:100%;accent-color:var(--sky);cursor:pointer}
+.small{color:var(--muted);font-size:14px}.mono{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}.aside{display:grid;gap:14px}
+.inner{padding:12px 16px}.pair{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 0}
+.pair+.pair{border-top:1px solid #213248}.green{color:var(--green)}.satselect{max-width:100%;width:100%;margin-bottom:7px}.pair strong{text-align:right;max-width:62%;word-break:break-word}
+.list{max-height:170px;overflow:auto}.list button{display:flex;width:100%;gap:9px;align-items:center;text-align:left;background:transparent;border:none;padding:6px 0;font-size:14px;color:var(--muted)}
+.list button:hover,.list button.active{color:var(--sky)}.list time{min-width:49px;color:var(--sky)}
+.notes{margin-top:14px;color:var(--muted);font-size:14px;display:grid;gap:5px}.notes strong{color:var(--text);font-weight:600}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.aside{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){main{padding-top:20px}.cards{grid-template-columns:repeat(2,1fr)}.aside{grid-template-columns:1fr}header{flex-wrap:wrap}.legend{gap:9px}.card strong{font-size:24px}}
+</style>
+</head>
+<body><main>
+<header><div><p class="kicker">STARRYNET / EXPERIMENT CONSOLE</p><h1 id="title">StarryNet 星座拓扑回放</h1>
+<p class="sub" id="subtitle"></p></div><div class="badge" id="mode"></div></header>
+<section class="cards" aria-label="拓扑概要">
+<div class="card"><span>卫星节点</span><strong id="satcount"></strong></div>
+<div class="card"><span>星间链路</span><strong id="islcount"></strong></div>
+<div class="card"><span>星地链路</span><strong id="gslcount"></strong></div>
+<div class="card"><span>地面站切换</span><strong id="changescount"></strong></div>
+</section>
+<div class="grid">
+<section class="panel">
+<div class="bar"><h2>星下点与链路</h2><div class="legend"><label><input type="checkbox" id="gridlines" checked> 星间网格</label><span data-dot>地面站</span><select id="mapmode" aria-label="地图范围"><option value="auto">区域</option><option value="world">全球</option></select></div></div>
+<canvas id="map" aria-label="卫星星下点和当前链路地图；使用右侧节点下拉框也可查看节点"></canvas>
+<div class="controls"><button id="play" type="button">播放</button><input type="range" min="0" id="range" value="0" aria-label="拓扑帧"><span class="clock" id="frame"></span></div>
+<div class="bar"><span class="clock" id="utc"></span><span class="small" id="frameevents"></span></div>
+</section>
+<aside class="aside">
+<section class="panel"><div class="bar"><h2>地面站接入</h2><span class="small">单向模型延迟</span></div><div id="stations" class="inner"></div></section>
+<section class="panel"><div class="bar"><h2>卫星节点详情</h2></div><div class="inner">
+<select id="sat" class="satselect" aria-label="选择卫星节点"></select><div id="detail"></div></div></section>
+<section class="panel"><div class="bar"><h2>星地切换记录</h2><span class="small">点选跳转</span></div><div id="switches" class="inner list"></div></section>
+<section class="panel" id="measurements" hidden><div class="bar"><h2 id="measuretitle">Docker Desktop 实测</h2><span class="small">实验记录</span></div><div id="measurebody" class="inner"></div></section>
+</aside></div>
+<footer class="notes"><p id="evidence"></p><p id="source"></p><p>星间连线是 StarryNet 逻辑网格，不代表实测激光链路。地图数据：Natural Earth。</p></footer>
+</main>
+<script id="experiment" type="application/json">/*__RUN_DATA__*/</script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('experiment').textContent), $=id=>document.getElementById(id);
+const S=D.catalog.satellites,G=D.status.ground,N=S.length,F=D.frames.length;
+const E=D.evidence||null, M=D.desktop||E;
+const canvas=$('map'), c=canvas.getContext('2d');
+let current=0, selected=1, timer=null, pins=[];
+$('range').max=String(F-1);
+$('satcount').textContent=N; $('changescount').textContent=D.changes.length;
+$('subtitle').textContent=(D.catalog.sha256?'Starlink TLE / Skyfield SGP4':'合成轨道 / Skyfield SGP4')+' · '+F+' 帧 · 每帧 1 秒';
+$('mode').textContent=D.status.mode==='topology-only'?'离线拓扑 · 容器仿真未运行':'网络实验拓扑 · '+D.status.state;
+$('evidence').textContent=D.status.mode==='topology-only'
+ ? '当前回放来自本机实际生成的 position 与 delay 文件；'+D.status.planned_events.length+' 项示例事件仅排程，未执行 Ping、iPerf 或 OSPF。'
+ : '本页显示预计算拓扑。网络收敛及业务结果须查看路由表、Ping 与 iPerf 输出。';
+if(D.desktop){
+  $('mode').textContent='Docker Desktop · 容器仿真完成';$('mode').classList.add('verified');
+  $('evidence').textContent='容器实测结果与模型回放已关联。此页面不轮询实时状态；运行编号：'+D.desktop.id+'。';
+  $('measurements').hidden=false;
+  const d=D.desktop, iperf=d.events.find(e=>e.name==='iPerf3'&&e.result[0]);
+  pair($('measurebody'),'Docker 节点',d.node_count,true);
+  pair($('measurebody'),'多跳 OSPF',d.events.some(e=>e.name==='OSPF')?'已验证':'—',true);
+  pair($('measurebody'),'定时 Ping 成功',d.ping_success+' / '+d.events.filter(e=>e.name==='ping').length,true);
+  pair($('measurebody'),'TCP iPerf3',iperf?iperf.result[1]+' Mbit/s':'—',true);
+}else if(E){
+  const ok=E.state==='completed';
+  $('title').textContent='StarryNet 真实 TLE 星座运行';
+  $('mode').textContent=ok?'WSL 原生 Docker · TLE 实验完成':'WSL 原生 Docker · '+E.state;
+  if(ok)$('mode').classList.add('verified');
+  $('evidence').textContent='本次 '+E.frames+' 帧实验运行于 '+E.engine+'；页面数据来自该次运行生成的 position/delay 以及 Ping、iPerf 与拓扑切换结果文件。';
+  $('measurements').hidden=false;
+  $('measuretitle').textContent='本次容器实验证据';
+  pair($('measurebody'),'Docker Engine',E.engine.replace('Ubuntu WSL2 native Docker Engine','WSL2 原生 Docker'));
+  pair($('measurebody'),'节点 / 链路',E.node_count+' 节点 / 50 ISL',true);
+  pair($('measurebody'),'Ping 成功',E.ping.success+' / '+E.ping.attempted+(E.ping.loss_free===E.ping.attempted?' · 全部零丢包':''),true);
+  pair($('measurebody'),'TCP iPerf3',E.iperf&&E.iperf.ok?E.iperf.receiver_mbps+' Mbit/s（接收）':'失败',!!(E.iperf&&E.iperf.ok));
+  pair($('measurebody'),'星地切换',E.handovers.length?E.handovers.map(h=>'F'+h.frame+'：'+h.remove.join(',')+' → '+h.add.join(',')).join('；'):'无');
+  pair($('measurebody'),'退出码',E.exit_code,E.exit_code===0);
+}
+$('source').textContent='轨道输入：'+D.catalog.source.replace(/\n/g,' · ')+(D.catalog.sha256?' · SHA-256 '+D.catalog.sha256.slice(0,12)+'…':'');
+for(const s of S){const op=document.createElement('option');op.value=s.id;op.textContent='#'+s.id+' · '+s.name;$('sat').append(op);}
+const stationName=id=>G.find(x=>x.id===id).name;
+const satList=ids=>ids.length?ids.map(x=>'#'+x).join(' / '):'无接入';
+for(const item of D.changes){
+  const b=document.createElement('button'), t=document.createElement('time'), s=document.createElement('span');
+  t.textContent='F'+String(item.frame).padStart(3,'0'); t.className='mono';
+  s.textContent=stationName(item.gs)+'：'+satList(item.before)+' → '+satList(item.after);
+  b.dataset.frame=item.frame;b.append(t,s);b.addEventListener('click',()=>{pause();display(item.frame-1);});$('switches').append(b);
+}
+if(!D.changes.length)$('switches').textContent='本次窗口内未观察到星地切换。';
+const wrap=x=>((x+180)%360+360)%360-180;
+const rads=Math.PI/180;
+const all=[...D.frames[0].lla,...D.frames[F-1].lla,...G.map(g=>[g.lat,g.lon])];
+const ctr=Math.atan2(all.reduce((r,p)=>r+Math.sin(p[1]*rads),0),all.reduce((r,p)=>r+Math.cos(p[1]*rads),0))/rads;
+const lo=all.map(p=>wrap(p[1]-ctr)), la=all.map(p=>p[0]);
+function projection(w,h){
+  if($('mapmode').value==='world') return {west:-180,east:180,south:-82,north:82,origin:0,spacing:30};
+  const mx=(Math.min(...lo)+Math.max(...lo))/2,my=(Math.min(...la)+Math.max(...la))/2;
+  let dx=Math.max(22,(Math.max(...lo)-Math.min(...lo))*.62),dy=Math.max(14,(Math.max(...la)-Math.min(...la))*.65);
+  if(dx/dy<w/h)dx=dy*w/h;else dy=dx*h/w;
+  return {west:Math.max(-180,mx-dx),east:Math.min(180,mx+dx),south:Math.max(-88,my-dy),north:Math.min(88,my+dy),origin:ctr,spacing:dx>60?30:10};
+}
+function renderMap(){
+  const w=canvas.clientWidth,h=canvas.clientHeight,dpr=Math.min(devicePixelRatio||1,2);
+  if(!w||!h)return;
+  if(canvas.width!==Math.round(w*dpr)||canvas.height!==Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);}
+  c.setTransform(dpr,0,0,dpr,0,0);
+  c.fillStyle='#0a1524';c.fillRect(0,0,w,h);
+  const v=projection(w,h), x=lon=>(lon-v.west)/(v.east-v.west)*w, y=lat=>(v.north-lat)/(v.north-v.south)*h;
+  const project=(lat,lon)=>[x(wrap(lon-v.origin)),y(lat)];
+  const line=(ax,ay,bx,by)=>{c.beginPath();c.moveTo(ax,ay);c.lineTo(bx,by);c.stroke();};
+  c.strokeStyle='#1e3047';c.lineWidth=1;c.fillStyle='#687f99';c.font='11px Consolas,monospace';
+  for(let i=-180;i<180;i+=v.spacing){const px=x(wrap(i-v.origin));if(px>2&&px<w){line(px,0,px,h);c.fillText(i+'°',px+4,h-10);}}
+  for(let i=-80;i<90;i+=v.spacing){const py=y(i);if(py>8&&py<h){line(0,py,w,py);c.fillText(i+'°',6,py-4);}}
+  c.fillStyle='#192d40';c.strokeStyle='#2e4860';c.lineWidth=.8;
+  for(const ring of D.land){
+    const lons=[wrap(ring[0][0]-v.origin)];
+    for(let i=1;i<ring.length;i++)lons.push(lons[i-1]+wrap(ring[i][0]-ring[i-1][0]));
+    const minx=Math.min(...lons),maxx=Math.max(...lons);
+    for(const k of [-360,0,360]){
+      if(maxx+k<v.west||minx+k>v.east)continue;
+      c.beginPath();
+      ring.forEach((p,i)=>i?c.lineTo(x(lons[i]+k),y(p[1])):c.moveTo(x(lons[i]+k),y(p[1])));
+      c.closePath();c.fill();c.stroke();
+    }
+  }
+  const frame=D.frames[current], points=frame.lla.map(p=>project(p[0],p[1]));
+  for(const g of G)points.push(project(g.lat,g.lon));
+  for(const [a,b] of frame.links){
+    const gsl=b>N; if(!gsl&&!$('gridlines').checked)continue;
+    const [px,py]=points[a-1], [qx,qy]=points[b-1], period=360*w/(v.east-v.west);
+    c.strokeStyle=gsl?'#68e5ba':'#4c91b6a0';c.lineWidth=gsl?2.2:1;
+    if(Math.abs(px-qx)<period/2)line(px,py,qx,qy);
+    else{const d=px>qx?period:-period;line(px,py,qx+d,qy);line(px-d,py,qx,qy);}
+  }
+  pins=points.slice(0,N);
+  points.forEach(([px,py],i)=>{
+    const id=i+1, gs=i>=N;
+    if(px<0||py<0||px>w||py>h)return;
+    c.fillStyle=gs?'#68e5ba':id===selected?'#eff9ff':'#65d6ff';
+    c.beginPath();if(gs)c.rect(px-4,py-4,8,8);else c.arc(px,py,id===selected?5:3,0,Math.PI*2);c.fill();
+    if(id===selected||gs){
+      c.font='bold 12px system-ui'; const label=gs?'GS '+id:'SAT '+id;
+      const ox=gs&&i===N?-8-c.measureText(label).width:8;
+      const oy=gs?-8:17;
+      c.strokeStyle='#0a1524';c.lineWidth=4;c.strokeText(label,px+ox,py+oy);c.fillText(label,px+ox,py+oy);
+    }
+  });
+}
+function pair(root,label,value,accent){
+  const row=document.createElement('div');row.className='pair';
+  const a=document.createElement('span'), b=document.createElement('strong');
+  a.className='small';a.textContent=label;b.textContent=value;b.className=accent?'green mono':'mono';
+  row.append(a,b);root.append(row);
+}
+function display(i){
+  current=Number(i);
+  const f=D.frames[current], pos=f.lla[selected-1], sat=S[selected-1];
+  $('range').value=current;$('sat').value=selected;
+  $('frame').textContent=String(current+1).padStart(3,'0')+' / '+F;
+  $('utc').textContent=f.utc+' UTC';
+  $('islcount').textContent=f.links.filter(x=>x[1]<=N).length;
+  $('gslcount').textContent=f.links.filter(x=>x[1]>N).length;
+  const planned=D.status.planned_events.filter(([t])=>t===current+1).map(([,type])=>type);
+  const names={nodes:'容器创建',links:'链路创建',OSPF:'OSPF',handover:'星地切换',utility:'资源采样',
+               ping:'Ping',iPerf3:'iPerf3',damage:'故障注入',recovery:'恢复','route table':'路由表','next-hop':'指定下一跳'};
+  const measured=M?M.events.filter(e=>e.frame===current+1).map(e=>names[e.name]||e.name):[];
+  $('frameevents').textContent=M?(measured.length?'已执行：'+measured.join('、'):'本帧无实测事件')
+    :(planned.length?'计划：'+planned.join('、'):'本帧无计划事件');
+  $('stations').replaceChildren();
+  for(const g of G){
+    const gs=f.links.filter(x=>x[1]===g.id);pair($('stations'),g.name,gs.length?gs.map(x=>'#'+x[0]+' · '+x[2].toFixed(2)+' ms').join(' / '):'未接入',gs.length>0);
+  }
+  $('detail').replaceChildren();
+  pair($('detail'),'NORAD 编号',sat.norad??'—');
+  pair($('detail'),'纬度 / 经度',pos[0].toFixed(2)+'° / '+pos[1].toFixed(2)+'°');
+  pair($('detail'),'椭球高',pos[2].toFixed(1)+' km');
+  const peers=f.links.filter(x=>x[0]===selected||x[1]===selected).map(x=>x[0]===selected?x[1]:x[0]);
+  pair($('detail'),'当前邻居',satList(peers));
+  $('switches').querySelectorAll('button').forEach(b=>b.classList.toggle('active',Number(b.dataset.frame)===current+1));
+  renderMap();
+}
+function pause(){if(timer!==null)clearInterval(timer);timer=null;$('play').textContent='播放';$('play').setAttribute('aria-pressed','false');}
+$('play').addEventListener('click',()=>{
+  if(timer!==null){pause();return;}
+  if(current===F-1)display(0);
+  $('play').textContent='暂停';$('play').setAttribute('aria-pressed','true');
+  timer=setInterval(()=>{if(current<F-1)display(current+1);else pause();},1000);
+});
+$('range').addEventListener('input',e=>display(e.target.value));
+$('sat').addEventListener('change',e=>{selected=Number(e.target.value);display(current);});
+$('gridlines').addEventListener('change',renderMap);$('mapmode').addEventListener('change',renderMap);
+canvas.addEventListener('click',e=>{
+  const r=canvas.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+  const d=pins.map(([px,py],i)=>[Math.hypot(px-x,py-y),i+1]).sort((a,b)=>a[0]-b[0])[0];
+  if(d&&d[0]<14){selected=d[1];display(current);}
+});
+new ResizeObserver(renderMap).observe(canvas);
+display(Math.min(F-1,Math.max(0,(parseInt(location.hash.slice(1),10)||1)-1)));
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+time 99:
+duration 60:
+add:
+16-27
+del:
+6-27
+time 100:
+end of the emulation! 

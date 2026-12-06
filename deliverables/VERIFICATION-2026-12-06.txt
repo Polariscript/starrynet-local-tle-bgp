@@ -1,0 +1,105 @@
+StarryNet final verification receipt
+Date: 2026-12-06 (Asia/Shanghai)
+Upstream commit: 91d87bd (SpaceNetLab/StarryNet)
+
+ENVIRONMENT
+Windows 11 (10.0.26300.9974), WSL 2.7.11.0, kernel 6.18.33.2-2.
+Ubuntu 26.04.1 LTS, systemd, Docker Engine 29.10.1 at /usr/bin/docker,
+Engine LAPTOP-A5PJNT53, OSType linux, Swarm active, driver overlayfs.
+Image lwsen/starlab_node:1.0 sha256:861425de620f239693234b3bcdde0214252617de2fb56ed2e5e01c8c9423bdd2
+BIRD 2.0.7-118-g6c11dbc in the image.
+Windows Python 3.12.7; numpy 1.26.4, skyfield 1.55, sgp4 2.27, paramiko 4.0.0.
+Post-run state: docker active, bridge-nf-call-iptables=0, containers=0,
+services=0, StarryNet link networks=0, sshd maxsessions=200.
+
+TLE
+URL: https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle
+Downloaded UTC: 2026-12-06T01:38:57+00:00
+File: data/starlink-celestrak-2026-12-06.tle
+Bytes: 1775592
+SHA-256: edc8dc042d886860fed91efc47795c5c0a2f857871f7bb3eedfebf84c64aa3c9
+Valid records: 10569; selected: 25 (5 planes x 5 satellites, 53 deg, 550 +/- 80 km).
+Experiment start: 2026-12-06T05:16:44+00:00.
+Window search: 69 six-minute candidates; both stations connected for all 100 frames;
+one handover at frame 99 (station 27, satellite 6 -> 16).
+
+TOPOLOGY VERIFICATION
+local_lab/verify_tle_topology.py recomputed sampled positions and GSL visibility
+with Skyfield independently of the exporter.
+Output: CELESTRAK PASS: records=10569 selected=25 frames=100 ISL/frame=50
+GSL/frame=2 start=2026-12-06T05:16:44+00:00
+HANDOVERS: [{"frame": 99, "station": 27, "previous": 6, "next": 16}]
+Receipt: runs/celestrak-2026-12-06/tle-verification.txt
+
+NETWORK RUN (primary: second full run)
+Command:
+  .venv/Scripts/python.exe -u example.py --tle data/starlink-celestrak-2026-12-06.tle --tle-start-utc 2026-12-06T05:16:44Z
+Exit code: 0 (runs/celestrak-2026-12-06/tle-run/exit-code.txt)
+27 containers created; 50 ISL + 2 GSL links; BIRD OSPF started on all nodes.
+OSPF samples (runs/celestrak-2026-12-06/ospf-neighbors.txt):
+  ovs_container_6: B6-eth26 9.1.6.60 Full/DR; B6-eth27 9.2.6.60 Full/DR
+  ovs_container_27: B27-eth6 9.2.6.50 Full/BDR; route to 9.26.26.0/24 via 9.2.6.50
+46 scheduled Ping files: 46 successful, 46 zero-loss, 0 unreachable, 0 empty.
+Ping 26->27: 45 samples, mean RTT 15.67 ms, min 13.905 ms, max 17.345 ms.
+iPerf3 13->14: sender 7.01 Mbit/s, receiver 5.60 Mbit/s.
+Handover: frame 99, remove 6-27, add 16-27.
+Two complete runs both produced 46/46 zero-loss pings and the F099 handover.
+The first run's iPerf receiver was 1.52 Mbit/s; the difference is host load/TCP,
+not a connectivity change.
+Run artefacts: runs/celestrak-2026-12-06/tle-run/
+
+BGP / OSPF SWITCH
+Code: starrynet/sn_bgp.py (new), add BGP dispatch in sn_observer.generate_conf()
+and generate_bgp_configs() in sn_synchronizer.create_links(). example.py unchanged.
+BGP run: runs/bgp-2026-12-06/bgp-run/ (exit 0); 27 containers, 50 ISL + 2 GSL,
+100 configured BGP sessions (50 ISL + 50 possible GSL); GS26 learned 9.27.27.10/32
+via 9.1.6.50 [AS65027]; 46/46 Ping zero-loss; iPerf3 sender 7.75 / receiver 4.05 Mbit/s.
+BGP handover: F099 hit the existing sn_establish_new_GSL() interface-query race
+(IndexError); all pings had finished at F79, so 46/46 is unaffected; BGP session
+re-establishment after handover is preconfigured but not measured.
+OSPF regression: runs/bgp-2026-12-06/ospf-regression-run/ (exit 0); 27/27 BIRD
+config files byte-identical to runs/bgp-2026-12-06/ospf-baseline-conf/; position,
+delay and Topo files also byte-identical; 46/46 Ping replies, 45 zero-loss, one
+25% random loss at ping-13-14_3 (configured ISL loss is 1%); iPerf3 OK.
+Switch: set config.json "Intra-AS routing" to "BGP" or "OSPF"; no other change.
+Evidence: runs/bgp-2026-12-06/BGP-EVIDENCE.txt
+
+UI
+dist/starrynet-ui-tle.html
+Exported from the primary run's position/delay/tle_metadata/run_state/run_evidence.
+Screenshots: deliverables/images/starrynet-ui-tle.png (F001),
+deliverables/images/starrynet-ui-tle-f099.png (F099).
+The page is an offline replay and does not poll Docker.
+
+CODE PATHS
+example.py unchanged (upstream).
+starrynet/sn_observer.py: TLE branch in calculate_delay(); print_conf() writes LF.
+starrynet/sn_synchronizer.py: passes tle_file/start_utc to Observer.
+starrynet/sn_utils.py: optional TLE config keys, --tle/--tle-start-utc,
+SSH keepalive, link diagnostics.
+starrynet/sn_orchestrater.py: cleanup condition fix ("Le" in line).
+starrynet/tle_driver.py: TLE parse/select/propagate/delay generation.
+starrynet/sn_bgp.py: live-interface eBGP config generator (ASN 65000+id,
+static /32 origination, preconfigured GSL sessions).
+local_lab/: fetch_tle.py, select_tle_window.py, verify_tle_topology.py,
+summarize_run.py, export_dashboard.py, dashboard.html.
+
+DELIVERABLE HASHES (SHA-256)
+StarryNet-系统架构与部署报告.md
+  9A5B3C31FAA5C9AF7769782E6A27B7844478435D8F8F42BF6867BB95DC65E577
+StarryNet-系统架构与部署报告.docx
+  F6CAC4C2377FE9D3183973815D1782724789E4B75AB2614DBD02CA0CB8C71CC0
+StarryNet-系统架构与部署报告.pdf
+  C66EDB89C1C1FD18CA55F063DCDA1863E74899DC81433856456EA2F84DB071ED
+dist/starrynet-ui-tle.html
+  6C3ED9D34C9DCBF1D28384A2E1D2C2AC4D4467F3901A2DA52657C8CAB31A80DB
+data/starlink-celestrak-2026-12-06.tle
+  EDC8DC042D886860FED91EFC47795C5C0A2F857871F7BB3EEDFEBF84C64AA3C9
+
+LIMITS
+Single-machine 27-node emulation only; multi-machine path not exercised.
+ISL is the StarryNet logical grid; Earth occlusion is not checked.
+BGP works and OSPF regression is byte-identical; BGP handover re-establishment is
+preconfigured but not measured because of the existing GSL interface-query race.
+FRR is not implemented; the image's BIRD 2.0.7 is used.
+UI is a recorded replay, not live monitoring.

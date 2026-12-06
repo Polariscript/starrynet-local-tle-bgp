@@ -1,0 +1,467 @@
+{
+  "kind": "wsl-native-docker",
+  "engine": "Ubuntu WSL2 native Docker Engine LAPTOP-A5PJNT53 (linux, Swarm active, BGP)",
+  "docker_cli": "/usr/bin/docker",
+  "swarm": "active",
+  "exit_code": 0,
+  "state": "completed",
+  "frames": 100,
+  "node_count": 27,
+  "ping": {
+    "attempted": 46,
+    "success": 46,
+    "loss_free": 46,
+    "unreachable": 0,
+    "loss": 0,
+    "empty": 0,
+    "other": 0
+  },
+  "iperf": {
+    "frame": 4,
+    "src": 13,
+    "des": 14,
+    "file": "perf-13-14_4.txt",
+    "ok": true,
+    "sender_mbps": 7.75,
+    "receiver_mbps": 4.05
+  },
+  "handovers": [
+    {
+      "frame": 99,
+      "add": [
+        "16-27"
+      ],
+      "remove": [
+        "6-27"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 1,
+      "name": "nodes",
+      "result": "27 Docker containers"
+    },
+    {
+      "frame": 1,
+      "name": "links",
+      "result": "50 ISL and 2 GSL links configured"
+    },
+    {
+      "frame": 1,
+      "name": "OSPF",
+      "result": "BIRD OSPF started on every node"
+    },
+    {
+      "frame": 99,
+      "name": "handover",
+      "result": {
+        "frame": 99,
+        "add": [
+          "16-27"
+        ],
+        "remove": [
+          "6-27"
+        ]
+      }
+    },
+    {
+      "frame": 3,
+      "name": "ping",
+      "result": [
+        1,
+        "13→14: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 35,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 36,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 37,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 38,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 39,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 40,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 41,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 42,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 43,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 44,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 45,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 46,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 47,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 48,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 49,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 50,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 51,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 52,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 53,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 54,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 55,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 56,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 57,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 58,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 59,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 60,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 61,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 62,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 63,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 64,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 65,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 66,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 67,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 68,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 69,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 70,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 71,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 72,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 73,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 74,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 75,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 76,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 77,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 78,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 79,
+      "name": "ping",
+      "result": [
+        1,
+        "26→27: 4 sent, 4 received, 0% loss"
+      ]
+    },
+    {
+      "frame": 4,
+      "name": "iPerf3",
+      "result": [
+        1,
+        4.05
+      ]
+    },
+    {
+      "frame": 15,
+      "name": "route table",
+      "result": "338 entries"
+    },
+    {
+      "frame": 2,
+      "name": "utility",
+      "result": "CPU/memory sample"
+    }
+  ],
+  "artifacts": {
+    "positions": 100,
+    "delays": 100,
+    "bird_configs": 27
+  },
+  "tle": {
+    "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle\n2026-12-06T01:38:57+00:00",
+    "sha256": "edc8dc042d886860fed91efc47795c5c0a2f857871f7bb3eedfebf84c64aa3c9",
+    "catalog_count": 10569,
+    "start_utc": "2026-12-06T05:16:44+00:00",
+    "satellites": 25
+  }
+}

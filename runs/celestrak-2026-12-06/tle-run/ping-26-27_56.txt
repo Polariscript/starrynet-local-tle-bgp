@@ -1,0 +1,9 @@
+PING 9.27.27.10 (9.27.27.10) 56(84) bytes of data.
+64 bytes from 9.27.27.10: icmp_seq=1 ttl=63 time=15.4 ms
+64 bytes from 9.27.27.10: icmp_seq=2 ttl=63 time=15.3 ms
+64 bytes from 9.27.27.10: icmp_seq=3 ttl=63 time=15.3 ms
+64 bytes from 9.27.27.10: icmp_seq=4 ttl=63 time=15.3 ms
+
+--- 9.27.27.10 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 43ms
+rtt min/avg/max/mdev = 15.321/15.375/15.462/0.161 ms, pipe 2
