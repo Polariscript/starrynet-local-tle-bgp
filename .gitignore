@@ -1,0 +1,18 @@
+# Python / environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/*.map
+
+# IDE / local temporary files
+.idea/
+.tmp/
+config.local.json
+config.json.notes.txt
+
+# Local experiment output (final selected evidence is tracked explicitly)
+starlink-5-5-550-53-grid-LeastDelay/
+runs/pdf-format-preview/
+.diagnostics_linkinit/
